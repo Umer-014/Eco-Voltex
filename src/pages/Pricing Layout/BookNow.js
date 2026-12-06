@@ -1,4 +1,4 @@
-import React, { useMemo, useState, useEffect } from "react";
+import React, { useCallback, useMemo, useState, useEffect } from "react";
 import Header from "../../components/Header/Header";
 import Footer from "../../components/Footer/Footer";
 import PageImage from "../../components/Images/PageImage";
@@ -162,8 +162,6 @@ const currency = (n) =>
     Number(n || 0)
   );
 const stripPhone = (s) => (s || "").replace(/[^\d]/g, "");
-const isUKMobile = (s) =>
-  /^[+]?\d{0,2}\s?0?7\d{9}$/.test((s || "").replace(/\s+/g, ""));
 
 export default function BookNow() {
   const [audience, setAudience] = useState("home");
@@ -328,7 +326,7 @@ export default function BookNow() {
     });
 
   // compute per-service breakdown
-  const computeServiceBreakdown = (svcKey) => {
+  const computeServiceBreakdown = useCallback((svcKey) => {
     const svc = PRICING.services[svcKey];
     const inputs = serviceInputs[svcKey] || {};
     const addons = serviceAddons[svcKey] || {};
@@ -390,7 +388,7 @@ export default function BookNow() {
     const total = subtotal + vat;
 
     return { base, variable, addonTotal, subtotal, vat, total, notes };
-  };
+  }, [serviceInputs, serviceAddons]);
 
   // aggregate breakdown for all selected services
   const breakdown = useMemo(() => {
@@ -408,7 +406,7 @@ export default function BookNow() {
     });
 
     return { perService, grandSubtotal, grandVat, grandTotal };
-  }, [selectedServices, serviceInputs, serviceAddons]);
+  }, [selectedServices, computeServiceBreakdown]);
 
   // Validation
   const [sending, setSending] = useState(false);
@@ -424,7 +422,6 @@ export default function BookNow() {
   })();
 
   const addressOk = customer.address.trim().length >= 5;
-  const allOk = nameOk && phoneOk && addressOk && selectedServices.length > 0;
 
   // WhatsApp message (lists all selected services)
   // WhatsApp message (lists all selected services, grand total with 25% discount)
