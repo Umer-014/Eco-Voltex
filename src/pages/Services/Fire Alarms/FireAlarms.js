@@ -149,7 +149,6 @@ export default function FireAlarmsPremium() {
 
   // State
   const [audience, setAudience] = React.useState("business");
-  const [postcode, setPostcode] = React.useState("");
   const [consent, setConsent] = React.useState(null);
   const [, setActiveSection] = React.useState("value");
 
