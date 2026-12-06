@@ -5,18 +5,19 @@ const SITE_URL = 'https://www.ecovoltex.co.uk';
 
 const links = [
   { url: '/', changefreq: 'weekly', priority: 1.0 },
-  { url: '/about', changefreq: 'monthly', priority: 0.6 },
-  { url: '/faq', changefreq: 'monthly', priority: 0.6 },
-  { url: '/contact', changefreq: 'monthly', priority: 0.7 },
-  { url: '/areas-we-cover', changefreq: 'monthly', priority: 0.7 },
-  { url: '/book now', changefreq: 'monthly', priority: 0.8 },
-  { url: '/services/emergency-electrical', changefreq: 'monthly', priority: 0.9 },
-  { url: '/services/electrical-installation-maintenance', changefreq: 'monthly', priority: 0.8 },
-  { url: '/services/fire-alarms', changefreq: 'monthly', priority: 0.8 },
-  { url: '/services/cctv', changefreq: 'monthly', priority: 0.8 },
-  { url: '/services/pat-testing', changefreq: 'monthly', priority: 0.8 },
-  { url: '/services/ev-charging', changefreq: 'monthly', priority: 0.8 },
-  { url: '/services/it-digital-services', changefreq: 'monthly', priority: 0.7 },
+  { url: '/about', changefreq: 'weekly', priority: 0.6 },
+  { url: '/faq', changefreq: 'weekly', priority: 0.6 },
+  { url: '/contact', changefreq: 'weekly', priority: 0.7 },
+  { url: '/areas-we-cover', changefreq: 'weekly', priority: 0.7 },
+  { url: '/book now', changefreq: 'weekly', priority: 0.8 },
+  { url: '/services/emergency-electrical', changefreq: 'weekly', priority: 0.9 },
+  { url: '/services/electrical-installation-maintenance', changefreq: 'weekly', priority: 0.8 },
+  { url: '/services/fire-alarms', changefreq: 'weekly', priority: 0.8 },
+  { url: '/services/cctv', changefreq: 'weekly', priority: 0.8 },
+  { url: '/services/pat-testing', changefreq: 'weekly', priority: 0.8 },
+  { url: '/services/ev-charging', changefreq: 'weekly', priority: 0.8 },
+  { url: '/services/certificates', changefreq: 'weekly', priority: 0.7 },
+  { url: '/services/it-digital-services', changefreq: 'weekly', priority: 0.7 },
 ];
 
 const sitemap = new SitemapStream({ hostname: SITE_URL });

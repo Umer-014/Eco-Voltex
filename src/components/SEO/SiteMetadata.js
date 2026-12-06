@@ -59,6 +59,11 @@ const pages = {
     description:
       "Plan home or workplace EV charger installation in London with an assessment of your electrical supply, parking and installation requirements.",
   },
+  "/services/certificates": {
+    title: "Electrical Certificates & Compliance London | Eco Voltex",
+    description:
+      "Electrical inspection, EICR, electrical installation certificates, PAT testing and fire safety services across London.",
+  },
   "/areas-we-cover": {
     title: "Areas We Cover | London & Surrounding Areas",
     description:

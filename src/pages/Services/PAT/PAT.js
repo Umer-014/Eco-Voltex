@@ -481,7 +481,7 @@ export default function PatTestingPage() {
                     <td data-label="Equipment">
                       110&nbsp;V portable tools &amp; leads
                     </td>
-                    <td data-label="Formal Visual Inspection">Monthly</td>
+                    <td data-label="Formal Visual Inspection">weekly</td>
                     <td data-label="Combined Inspection &amp; Test">
                       Before first use on site, then every 3&nbsp;months
                     </td>
@@ -495,7 +495,7 @@ export default function PatTestingPage() {
                     </td>
                     <td data-label="Formal Visual Inspection">Weekly</td>
                     <td data-label="Combined Inspection &amp; Test">
-                      Before first use on site, then monthly
+                      Before first use on site, then weekly
                     </td>
                   </tr>
                   <tr>
@@ -505,7 +505,7 @@ export default function PatTestingPage() {
                     <td data-label="Equipment">
                       Office equipment used on site
                     </td>
-                    <td data-label="Formal Visual Inspection">6-monthly</td>
+                    <td data-label="Formal Visual Inspection">6-weekly</td>
                     <td data-label="Combined Inspection &amp; Test">
                       Before first use on site, then yearly
                     </td>
@@ -516,11 +516,11 @@ export default function PatTestingPage() {
                       Fixed &amp; portable RCD protection
                     </td>
                     <td data-label="Formal Visual Inspection">
-                      Weekly (fixed); Monthly (portable)
+                      Weekly (fixed); weekly (portable)
                     </td>
                     <td data-label="Combined Inspection &amp; Test">
-                      Before first use on site, then 3-monthly (portable RCDs:
-                      monthly user test)
+                      Before first use on site, then 3-weekly (portable RCDs:
+                      weekly user test)
                     </td>
                   </tr>
 

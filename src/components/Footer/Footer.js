@@ -21,6 +21,7 @@ const footerServices = [
   { to: "/services/PAT-testing", label: "PAT Testing Services" },
   { to: "/services/Fire-alarms", label: "Fire Alarm Services" },
   { to: "/services/CCTV", label: "CCTV & Security Systems" },
+  { to: "/services/Certificates", label: "Certificates & Compliance" },
   { to: "/services/IT-Digital-Services", label: "IT & Digital Services" },
   
 ];

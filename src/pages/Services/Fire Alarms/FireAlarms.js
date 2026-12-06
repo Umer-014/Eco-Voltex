@@ -360,7 +360,7 @@ export default function FireAlarmsPremium() {
           name: "How often should it be tested?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Non-domestic: weekly user tests; competent servicing at intervals not exceeding six months. Domestic/HMO: monthly user tests; Grade A follows the weekly routine.",
+            text: "Non-domestic: weekly user tests; competent servicing at intervals not exceeding six months. Domestic/HMO: weekly user tests; Grade A follows the weekly routine.",
           },
         },
         {
@@ -1536,7 +1536,7 @@ export default function FireAlarmsPremium() {
                   title: "Maintenance",
                   bullets: [
                     "Non-domestic: competent servicing at intervals not exceeding 6 months",
-                    "Domestic/HMO: monthly user tests; Grade A follows the weekly routine",
+                    "Domestic/HMO: weekly user tests; Grade A follows the weekly routine",
                     "CO alarms: test per manufacturer guidance",
                     "Logbook updates; false-alarm reduction & housekeeping tips",
                     "Takeovers of existing systems; remedials and upgrades",
@@ -1747,7 +1747,7 @@ export default function FireAlarmsPremium() {
                 <h3>Non-domestic (BS 5839-1)</h3>
                 <ul className="list list--disc">
                   <li>Life categories L1–L5 • Property P1–P2 • Manual M</li>
-                  <li>Six-monthly servicing (maximum interval)</li>
+                  <li>Six-weekly servicing (maximum interval)</li>
                   <li>Zone charts, logbook, certificates issued</li>
                 </ul>
               </div>
@@ -1755,7 +1755,7 @@ export default function FireAlarmsPremium() {
                 <h3>Domestic/HMO (BS 5839-6)</h3>
                 <ul className="list list--disc">
                   <li>Grades A/C/D/F • LD1–LD3 coverage</li>
-                  <li>Monthly user tests; Grade A weekly routine</li>
+                  <li>weekly user tests; Grade A weekly routine</li>
                   <li>HMO: council-ready paperwork provided</li>
                 </ul>
               </div>
@@ -2079,7 +2079,7 @@ export default function FireAlarmsPremium() {
                 ],
                 [
                   "How often should it be tested?",
-                  "Non-domestic: weekly user tests; competent servicing at intervals not exceeding six months. Domestic/HMO: monthly user tests; Grade A follows the weekly routine.",
+                  "Non-domestic: weekly user tests; competent servicing at intervals not exceeding six months. Domestic/HMO: weekly user tests; Grade A follows the weekly routine.",
                 ],
                 [
                   "What categories exist?",
