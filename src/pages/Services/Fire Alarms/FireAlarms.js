@@ -2109,6 +2109,21 @@ export default function FireAlarmsPremium() {
           </div>
         </section>
 
+        <section className="section" aria-labelledby="electrical-certification">
+          <div className="container">
+            <h2 id="electrical-certification">
+              Electrical Certificates & Compliance
+            </h2>
+            <p>
+              For electrical installation inspections, EICR reports and
+              related electrical certification, visit our{" "}
+              <a href="/services/Certificates">
+                Certificates & Compliance Services
+              </a>.
+            </p>
+          </div>
+        </section>
+
         {/* Minimal Service JSON-LD */}
         <script
           type="application/ld+json"
