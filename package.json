@@ -35,11 +35,29 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "postbuild": "react-snap",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
   "reactSnap": {
-    "inlineCss": true
+    "inlineCss": false,
+    "crawl": false,
+    "fixWebpackChunksIssue": false,
+    "include": [
+      "/",
+      "/about",
+      "/services/PAT-testing",
+      "/services/Fire-alarms",
+      "/services/CCTV",
+      "/contact",
+      "/faq",
+      "/services/Electrical-Installation-Maintenance",
+      "/services/Emergency-Electrical",
+      "/services/IT-Digital-Services",
+      "/services/EV-Charging",
+      "/services/Certificates",
+      "/areas-we-cover"
+    ]
   },
   "eslintConfig": {
     "extends": [
@@ -61,6 +79,7 @@
   },
   "devDependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@topdev/react-snap": "^2.0.1",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",
     "tailwindcss": "^3.4.15",
