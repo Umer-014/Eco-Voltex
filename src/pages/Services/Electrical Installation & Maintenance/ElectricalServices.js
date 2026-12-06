@@ -617,6 +617,13 @@ export default function ElectricalServices() {
                 <p className="cctv-meta cctv-mt-8">
                   Eco Voltex is NAPIT-approved and UKAS-accredited.
                 </p>
+                <p className="cctv-meta cctv-mt-8">
+                  Need an electrical inspection report or certification for
+                  your property?{" "}
+                  <a href="/services/Certificates">
+                    Explore our Certificates & Compliance Services
+                  </a>.
+                </p>
               </div>
             </div>
           </div>
