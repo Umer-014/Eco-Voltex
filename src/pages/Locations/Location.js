@@ -1,5 +1,5 @@
 // /mnt/data/Location.js
-import React, { useState, useEffect, useRef } from "react";
+import React, { useMemo, useState, useEffect, useRef } from "react";
 import Header from "../../components/Header/Header.js";
 import Footer from "../../components/Footer/Footer.js";
 import PageImage from "../../components/Images/PageImage";
