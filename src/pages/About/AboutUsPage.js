@@ -217,7 +217,7 @@ const AboutUsPage = () => {
           </p>
         </section>
 
- aria-labelledby="why-choose-ev">
+        <section className="section why-ev" aria-labelledby="why-choose-ev">
           <h2 id="why-choose-ev" className="section__title">Why Choose Eco Voltex?</h2>
 
           <div className="why-ev__wrap">
