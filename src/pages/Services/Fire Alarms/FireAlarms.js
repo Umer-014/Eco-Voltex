@@ -149,11 +149,8 @@ export default function FireAlarmsPremium() {
 
   // State
   const [audience, setAudience] = React.useState("business");
-  const [postcode, setPostcode] = React.useState("");
-  const [pcResult, setPcResult] = React.useState("");
-  const [pcError, setPcError] = React.useState("");
   const [consent, setConsent] = React.useState(null);
-  const [activeSection, setActiveSection] = React.useState("value");
+  const [, setActiveSection] = React.useState("value");
 
   // Focus management for dialog
   const dialogRef = React.useRef(null);
@@ -179,70 +176,6 @@ export default function FireAlarmsPremium() {
     },
     [audience]
   );
-
-  // Helpers
-  const validUKPostcode = function (pc) {
-    if (!pc) return false;
-    var s = pc.trim().toUpperCase();
-    var re =
-      /^(GIR ?0AA|(?:(?:[A-PR-UWYZ][0-9]{1,2}|[A-PR-UWYZ][A-HK-Y][0-9]{1,2}|[A-PR-UWYZ][0-9][A-HJKPS-UW]|[A-PR-UWYZ][A-HK-Y][0-9][ABEHMNPRV-Y]) ?[0-9][ABD-HJLN-UW-Z]{2}))$/i;
-    return re.test(s);
-  };
-
-  const formatPostcode = function (pc) {
-    var s = (pc || "").toUpperCase().replace(/\s+/g, "");
-    return s.length > 3 ? s.slice(0, s.length - 3) + " " + s.slice(-3) : s;
-  };
-
-  const inCoverage = function (pc) {
-    var s = (pc || "").toUpperCase().replace(/\s+/g, "");
-    var allowed = [
-      "E",
-      "EC",
-      "N",
-      "NW",
-      "W",
-      "WC",
-      "SE",
-      "SW",
-      "BR",
-      "CR",
-      "DA",
-      "EN",
-      "HA",
-      "IG",
-      "KT",
-      "TW",
-      "UB",
-      "SM",
-      "RM",
-      "WD",
-      "SL",
-      "AL",
-    ];
-    for (var i = 0; i < allowed.length; i++) {
-      if (s.indexOf(allowed[i]) === 0) return true;
-    }
-    return false;
-  };
-
-  const checkPostcode = function (e) {
-    e.preventDefault();
-    var formatted = formatPostcode(postcode);
-    if (!validUKPostcode(formatted)) {
-      setPcError("Please enter a valid UK postcode (e.g., E1 6AN).");
-      setPcResult("");
-      return;
-    }
-    setPcError("");
-    setPostcode(formatted);
-    var inArea = inCoverage(formatted);
-    setPcResult(
-      inArea
-        ? "✅ You’re in our service area. We can usually survey within a few days."
-        : "ℹ Likely covered — share your address and we’ll confirm today."
-    );
-  };
 
   // ===== SEO / HEAD INJECTIONS =====
   React.useEffect(function () {
@@ -276,17 +209,6 @@ export default function FireAlarmsPremium() {
     canonical.setAttribute("href", origin + "/services/fire-alarms");
 
     // Open Graph / Twitter
-    var ensure = function (name, attr, value) {
-      var el = document.querySelector(name);
-      if (!el) {
-        el = document.createElement("meta");
-        if (name.indexOf("property") > -1) {
-          el.setAttribute("property", value.split("=")[0].split('"').pop());
-        }
-        document.head.appendChild(el);
-      }
-      return el;
-    };
     var ogTitle =
       document.querySelector('meta[property="og:title"]') ||
       document.createElement("meta");
@@ -620,26 +542,6 @@ export default function FireAlarmsPremium() {
     color: colors.text,
   };
 
-  // --- Pill heading band ---
-  const band = {
-    display: "inline-flex",
-    alignItems: "center",
-    gap: 10,
-    background: `linear-gradient(180deg, ${colors.navy}, ${colors.navy2})`,
-    color: "#EAF7F0",
-    border: "1px solid #12314D",
-    borderRadius: 12,
-    padding: "10px 14px",
-    boxShadow: "0 10px 30px rgba(5,22,40,.18)",
-  };
-  const dot = {
-    width: 8,
-    height: 8,
-    borderRadius: 999,
-    background: colors.mint,
-    display: "inline-block",
-  };
-
   // --- Data ---
   const standardsRowsND = [
     ["L1", "Life safety", "Automatic detection in all areas"],
@@ -725,7 +627,6 @@ export default function FireAlarmsPremium() {
                         id={"aud-tab-" + key}
                         role="tab"
                         aria-selected={selected}
-                        aria-pressed={selected}
                         aria-controls={"aud-panel-" + key}
                         tabIndex={selected ? 0 : -1}
                         onKeyDown={function (e) {
