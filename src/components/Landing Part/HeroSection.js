@@ -436,7 +436,29 @@ const HeroSection = () => {
         </div>
       </section>
 
-      <section className="ev-process">
+      <section className="ev-certificates" aria-labelledby="ev-certificates-title">
+        <div className="ev-shell">
+          <div className="ev-section-head">
+            <span className="ev-kicker">Electrical safety & compliance</span>
+            <h2 id="ev-certificates-title">Electrical Certificates & Compliance</h2>
+            <p>
+              Need an EICR, Electrical Installation Certificate or other
+              electrical compliance documentation? Explore our inspection,
+              testing and certification services for residential and
+              commercial properties.
+            </p>
+            <button
+              className="ev-button ev-button--primary"
+              onClick={() => goTo("/services/Certificates")}
+            >
+              Explore Certificates & Compliance
+              <ArrowUpRight size={18} aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+
         <div className="ev-shell ev-process__grid">
           <div className="ev-process__copy">
             <span className="ev-kicker">How it works</span>
