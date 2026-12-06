@@ -1028,6 +1028,21 @@ export default function PatTestingPage() {
           </div>
         </section>
 
+        <section className="ev-section" aria-labelledby="fixed-wiring-inspections">
+          <div className="ev-container">
+            <h2 id="fixed-wiring-inspections" className="ev-h2">
+              Need a Fixed Electrical Installation Inspection?
+            </h2>
+            <p>
+              PAT testing covers portable electrical equipment. For inspection
+              and reporting on the fixed electrical installation, explore our{" "}
+              <a href="/services/Certificates">
+                Electrical Certificates & Compliance Services
+              </a>.
+            </p>
+          </div>
+        </section>
+
         {/* FOOTER CTA */}
         <section className="ev-cta">
           <div className="ev-container ev-center">
