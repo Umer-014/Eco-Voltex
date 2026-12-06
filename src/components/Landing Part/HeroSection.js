@@ -459,6 +459,7 @@ const HeroSection = () => {
       </section>
 
 
+      <section className="ev-process">
         <div className="ev-shell ev-process__grid">
           <div className="ev-process__copy">
             <span className="ev-kicker">How it works</span>
