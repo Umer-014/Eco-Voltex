@@ -151,7 +151,7 @@ export default function FireAlarmsPremium() {
   const [audience, setAudience] = React.useState("business");
   const [postcode, setPostcode] = React.useState("");
   const [consent, setConsent] = React.useState(null);
-  const [activeSection, setActiveSection] = React.useState("value");
+  const [, setActiveSection] = React.useState("value");
 
   // Focus management for dialog
   const dialogRef = React.useRef(null);
