@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 const SITE_URL = "https://www.ecovoltex.co.uk";
+const SOCIAL_IMAGE = `${SITE_URL}/social-preview.png`;
 
 const pages = {
   "/": {
@@ -131,12 +132,14 @@ export default function SiteMetadata() {
     setMeta("property", "og:url", canonicalUrl);
     setMeta("property", "og:title", page.title);
     setMeta("property", "og:description", page.description);
-    setMeta("property", "og:image", `${SITE_URL}/logo1.png`);
+    setMeta("property", "og:image", SOCIAL_IMAGE);
+    setMeta("property", "og:image:secure_url", SOCIAL_IMAGE);
+    setMeta("property", "og:image:type", "image/png");
     setMeta("name", "twitter:card", "summary_large_image");
     setMeta("name", "twitter:url", canonicalUrl);
     setMeta("name", "twitter:title", page.title);
     setMeta("name", "twitter:description", page.description);
-    setMeta("name", "twitter:image", `${SITE_URL}/logo1.png`);
+    setMeta("name", "twitter:image", SOCIAL_IMAGE);
     setCanonical(canonicalUrl);
 
     let structuredData = document.getElementById("ev-page-jsonld");
