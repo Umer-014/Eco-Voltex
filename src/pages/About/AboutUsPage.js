@@ -202,7 +202,22 @@ const AboutUsPage = () => {
           </div>
         </section>
 
-        <section className="section why-ev" aria-labelledby="why-choose-ev">
+        <section className="section" aria-labelledby="certificates-compliance">
+          <h2 id="certificates-compliance" className="section__title">
+            Electrical Certificates & Compliance
+          </h2>
+          <p className="section__text">
+            We provide electrical inspection, testing and certification
+            services, including EICR reports and electrical installation
+            certificates.{" "}
+            <a href="/services/Certificates" className="about__link">
+              Explore our Certificates & Compliance Services
+            </a>
+            {" "}to find the appropriate service for your property.
+          </p>
+        </section>
+
+ aria-labelledby="why-choose-ev">
           <h2 id="why-choose-ev" className="section__title">Why Choose Eco Voltex?</h2>
 
           <div className="why-ev__wrap">
