@@ -1,15 +1,16 @@
 {
   "short_name": "EcoVoltex",
-  "name": "Eco Voltex - Sustainable Energy Solutions",
+  "name": "Eco Voltex - Professional Electrical Contractors",
   "icons": [
     {
-      "src": "logo1.png",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
+      "src": "eco-voltex-brand-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
+  "theme_color": "#0b1624",
   "background_color": "#ffffff"
 }
