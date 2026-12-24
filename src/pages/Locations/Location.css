@@ -1,0 +1,199 @@
+/* /mnt/data/Location.css */
+
+/* ================= Eco Voltex Brand Tokens ================= */
+:root {
+  --ev-deep-navy: #041E32;
+  --ev-eco-green: #16A34A;
+  --ev-accent: #128838;
+  --ev-text: #0B1320;
+  --ev-soft: #F4FBF7;
+  --ev-border: #D6E8DD;
+}
+
+/* Header */
+.location-header {
+  align-items: center;
+  background: linear-gradient(135deg, var(--ev-eco-green) 0%, #287271 100%);
+}
+
+.location-header-title {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: 700;
+  padding-top: 5%;
+  text-align: center;
+  color: #fff;
+}
+
+.location-header-description {
+  font-size: 1.125rem;
+  text-align: center;
+  color: #fff;
+  padding-bottom: 5%;
+}
+
+/* Section heading */
+.section-heading {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+/* Details row */
+.location-details {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Text */
+.text-paragraph {
+  flex: 0 0 60%;
+  text-align: justify;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Map wrapper */
+.location-map {
+  flex: 0 0 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.location-map iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 220px;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .location-details {
+    flex-direction: column;
+  }
+  .text-paragraph,
+  .location-map {
+    flex: 1 0 100%;
+  }
+  .location-map iframe {
+    width: 100%;
+    height: 250px;
+  }
+}
+
+/* Names + filter block */
+.location-name {
+  display: flex;
+  gap: 24px;
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Left side (paragraph + areas) */
+.location-list {
+  flex: 0 0 60%;
+}
+
+.location-list .intro {
+  margin-bottom: 16px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.region-title {
+  margin: 16px 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--ev-eco-green);
+}
+
+/* Areas grid */
+.areas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.areas li {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #111;
+  border: 1px solid #e5e7eb;
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.areas li:hover {
+  background: var(--ev-eco-green);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Right side (filter) */
+.location-filter {
+  flex: 0 0 40%;
+}
+
+.filter-label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.filter-select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .areas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .location-name {
+    flex-direction: column;
+  }
+  .location-filter {
+    order: 1;
+  }
+  .location-list {
+    order: 2;
+  }
+  .areas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .accordion-panel,
+  .chev,
+  .areas li {
+    transition: none !important;
+  }
+}
