@@ -3,7 +3,6 @@ import { Link, NavLink } from "react-router-dom";
 import PageImage from "../Images/PageImage";
 import { Drawer, List, ListItem, IconButton } from "@mui/material";
 import MenuIcon from "@mui/icons-material/Menu";
-import logo from "../../assets/logo.jpg";
 import "./header.css";
 
 const services = [
@@ -30,136 +29,124 @@ const navItems = [
 ];
 
 const Header = () => {
-  const [dropdownOpen, setDropdownOpen] = useState(false); // Desktop dropdown state
-  const [drawerOpen, setDrawerOpen] = useState(false); // State for the drawer
-  const [drawerDropdownOpen, setDrawerDropdownOpen] = useState(false); // Mobile dropdown state
+  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const [drawerOpen, setDrawerOpen] = useState(false);
+  const [drawerDropdownOpen, setDrawerDropdownOpen] = useState(false);
 
-  const toggleDropdown = () => {
-    setDropdownOpen(!dropdownOpen); // Toggle desktop dropdown visibility
-  };
-
-  const toggleDrawerDropdown = () => {
-    setDrawerDropdownOpen(!drawerDropdownOpen); // Toggle mobile dropdown visibility
-  };
-
-  const toggleDrawer = (open) => {
-    setDrawerOpen(open); // Toggle drawer visibility
-  };
+  const toggleDropdown = () => setDropdownOpen(!dropdownOpen);
+  const toggleDrawerDropdown = () => setDrawerDropdownOpen(!drawerDropdownOpen);
+  const toggleDrawer = (open) => setDrawerOpen(open);
 
   return (
     <header className="header">
       <div className="header-inner">
-        <div className="logo">
-        <Link to="/" className="logo">
-          <PageImage src={logo} alt="Eco Voltex Logo" className="logo-image" />
-          <div className="text-container">
-            <span className="company-name">Eco Voltex</span>
-            <p className="tagline">Sustainable Electrical Solutions</p>
-          </div>
+        <Link to="/" className="logo" aria-label="Eco Voltex home">
+          <PageImage
+            src="/eco-voltex-header-logo.svg"
+            alt="Eco Voltex – Professional Electrical Contractors"
+            className="logo-image"
+            priority
+          />
         </Link>
-        </div>
 
-      {/* Mobile Menu Button using Material-UI IconButton */}
-      <IconButton className="menu-toggle" onClick={() => toggleDrawer(true)} aria-label="Open navigation menu">
-        <MenuIcon style={{ color: "white" }} />
-      </IconButton>
+        {/* Mobile Menu Button */}
+        <IconButton className="menu-toggle" onClick={() => toggleDrawer(true)} aria-label="Open navigation menu">
+          <MenuIcon style={{ color: "white" }} />
+        </IconButton>
 
-      {/* Material-UI Drawer */}
-      <Drawer
-        anchor="right"
-        open={drawerOpen}
-        onClose={() => toggleDrawer(false)}
-      >
-        <List className="drawer">
-          {navItems.slice(0, 2).map((item) => (
-            <ListItem
-              key={item.to}
-              style={{ width: "300px" }}
-              onClick={() => toggleDrawer(false)}
-            >
-              <NavLink to={item.to} end={item.end} className="nav-link">
-                {item.label}
-              </NavLink>
-            </ListItem>
-          ))}
-
-          {/* Services Dropdown in Drawer */}
-          <ListItem onClick={toggleDrawerDropdown} className="drawer-dropdown-item">
-            <button className="nav-link dropdown-toggle" type="button">Services</button>
-            <div
-              className={`dropdown-menu ${drawerDropdownOpen ? "show" : ""}`}
-            >
-              {services.map((service) => (
-                <NavLink
-                  key={service.to}
-                  to={service.to}
-                  className="dropdown-item"
-                  onClick={() => toggleDrawer(false)}
-                >
-                  {service.label}
+        {/* Mobile Navigation Drawer */}
+        <Drawer
+          anchor="right"
+          open={drawerOpen}
+          onClose={() => toggleDrawer(false)}
+        >
+          <List className="drawer">
+            {navItems.slice(0, 2).map((item) => (
+              <ListItem
+                key={item.to}
+                style={{ width: "300px" }}
+                onClick={() => toggleDrawer(false)}
+              >
+                <NavLink to={item.to} end={item.end} className="nav-link">
+                  {item.label}
                 </NavLink>
-              ))}
-            </div>
-          </ListItem>
+              </ListItem>
+            ))}
 
-          {navItems.slice(2).map((item) => (
-            <ListItem key={item.to} onClick={() => toggleDrawer(false)}>
-              <NavLink to={item.to} className="nav-link">
-                {item.label}
-              </NavLink>
-            </ListItem>
-          ))}
-          <ListItem onClick={() => toggleDrawer(false)}>
-            <NavLink to="/Book Now" className="nav-link drawer-cta">
-              Book Now
-            </NavLink>
-          </ListItem>
-        </List>
-      </Drawer>
-
-      {/* Desktop Menu */}
-      <nav className="nav">
-        <ul className="nav-links">
-          {navItems.slice(0, 2).map((item) => (
-            <li className="nav-item" key={item.to}>
-              <NavLink to={item.to} end={item.end} className="nav-link">
-                {item.label}
-              </NavLink>
-            </li>
-          ))}
-          <li className="nav-item dropdown">
-            <button
-              onClick={toggleDropdown}
-              className="nav-link dropdown-toggle"
-              type="button"
-            >
-              Services
-            </button>
-            {dropdownOpen && (
-              <div className="dropdown-menu">
+            <ListItem onClick={toggleDrawerDropdown} className="drawer-dropdown-item">
+              <button className="nav-link dropdown-toggle" type="button">Services</button>
+              <div className={`dropdown-menu ${drawerDropdownOpen ? "show" : ""}`}>
                 {services.map((service) => (
-                  <NavLink key={service.to} to={service.to} className="dropdown-item">
+                  <NavLink
+                    key={service.to}
+                    to={service.to}
+                    className="dropdown-item"
+                    onClick={() => toggleDrawer(false)}
+                  >
                     {service.label}
                   </NavLink>
                 ))}
               </div>
-            )}
-          </li>
+            </ListItem>
 
-          {navItems.slice(2).map((item) => (
-            <li className="nav-item" key={item.to}>
-              <NavLink to={item.to} className="nav-link">
-                {item.label}
+            {navItems.slice(2).map((item) => (
+              <ListItem key={item.to} onClick={() => toggleDrawer(false)}>
+                <NavLink to={item.to} className="nav-link">
+                  {item.label}
+                </NavLink>
+              </ListItem>
+            ))}
+            <ListItem onClick={() => toggleDrawer(false)}>
+              <NavLink to="/Book Now" className="nav-link drawer-cta">
+                Book Now
+              </NavLink>
+            </ListItem>
+          </List>
+        </Drawer>
+
+        {/* Desktop Navigation */}
+        <nav className="nav">
+          <ul className="nav-links">
+            {navItems.slice(0, 2).map((item) => (
+              <li className="nav-item" key={item.to}>
+                <NavLink to={item.to} end={item.end} className="nav-link">
+                  {item.label}
+                </NavLink>
+              </li>
+            ))}
+            <li className="nav-item dropdown">
+              <button
+                onClick={toggleDropdown}
+                className="nav-link dropdown-toggle"
+                type="button"
+              >
+                Services
+              </button>
+              {dropdownOpen && (
+                <div className="dropdown-menu">
+                  {services.map((service) => (
+                    <NavLink key={service.to} to={service.to} className="dropdown-item">
+                      {service.label}
+                    </NavLink>
+                  ))}
+                </div>
+              )}
+            </li>
+
+            {navItems.slice(2).map((item) => (
+              <li className="nav-item" key={item.to}>
+                <NavLink to={item.to} className="nav-link">
+                  {item.label}
+                </NavLink>
+              </li>
+            ))}
+            <li className="nav-item">
+              <NavLink to="/Book Now" className="nav-link nav-link--cta">
+                Book Now
               </NavLink>
             </li>
-          ))}
-          <li className="nav-item">
-            <NavLink to="/Book Now" className="nav-link nav-link--cta">
-              Book Now
-            </NavLink>
-          </li>
-        </ul>
-      </nav>
+          </ul>
+        </nav>
       </div>
     </header>
   );
