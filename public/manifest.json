@@ -2,12 +2,7 @@
   "name": "Eco Voltex - Professional Electrical Contractors",
   "short_name": "Eco Voltex",
   "icons": [
-    {
-      "src": "favicon.png",
-      "sizes": "96x96",
-      "type": "image/png",
-      "purpose": "any"
-    }
+    { "src": "favicon.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }
   ],
   "start_url": ".",
   "display": "standalone",
