@@ -1,11 +1,11 @@
 {
-  "short_name": "EcoVoltex",
   "name": "Eco Voltex - Professional Electrical Contractors",
+  "short_name": "Eco Voltex",
   "icons": [
     {
-      "src": "eco-voltex-brand-logo.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "favicon.png",
+      "sizes": "96x96",
+      "type": "image/png",
       "purpose": "any"
     }
   ],
