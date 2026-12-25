@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-  <title id="title">Eco Voltex leaf and lightning logo</title>
-  <desc id="desc">A green leaf containing a white lightning bolt.</desc>
+  <title id="title">Eco Voltex leaf and lightning mark</title>
+  <desc id="desc">A bright green leaf with a bold white lightning bolt cut out through its centre.</desc>
   <defs>
     <linearGradient id="leaf" x1="0" y1="0.85" x2="1" y2="0.15">
       <stop offset="0" stop-color="#00a83b"/>
@@ -15,12 +15,14 @@
     C386 157 359 259 300 329
     C254 383 181 425 126 425Z"
     fill="url(#leaf)"/>
-  <path d="M352 126
-    L190 252
-    L253 252
-    L129 414
-    L204 286
-    L157 286
+  <path d="M354 112
+    L226 250
+    L294 250
+    L126 420
+    L190 278
+    L128 278
+    L250 158
+    L216 226
     Z"
     fill="#ffffff"/>
 </svg>
