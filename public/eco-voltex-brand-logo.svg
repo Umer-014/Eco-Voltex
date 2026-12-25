@@ -1,13 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
-  <title id="title">Eco Voltex leaf and lightning logo</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Eco Voltex brand mark</title>
+  <desc id="desc">A vivid green leaf with a white curved vein and a lime-green lightning bolt.</desc>
   <defs>
-    <linearGradient id="leafGreen" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#39b982"/>
-      <stop offset="1" stop-color="#12b94b"/>
+    <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#35bd79"/>
+      <stop offset="1" stop-color="#08b83e"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9ff00"/>
+      <stop offset="1" stop-color="#8ee600"/>
     </linearGradient>
   </defs>
   <rect width="512" height="512" rx="76" fill="#fff"/>
-  <path d="M112 378C77 326 83 242 131 169 185 88 286 55 415 42 404 171 368 277 293 342 236 391 159 413 112 378Z" fill="url(#leafGreen)"/>
-  <path d="M137 367 353 127" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/>
-  <path d="m277 184-91 129h66l-43 111 144-174h-77l45-66Z" fill="#fff"/>
+  <path d="M112 374C75 324 82 247 127 177 181 93 285 54 416 42 404 167 370 273 294 343 237 395 160 414 112 374Z" fill="url(#leaf)"/>
+  <path d="M137 363C202 291 274 211 358 126" fill="none" stroke="#fff" stroke-width="19" stroke-linecap="round"/>
+  <path d="M294 177 221 285H278L225 397 358 251H299L337 177Z"
+        fill="url(#bolt)" stroke="#168b32" stroke-width="10" stroke-linejoin="round"/>
 </svg>
