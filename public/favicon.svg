@@ -1,6 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
-<defs><linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#009b38"/><stop offset="1" stop-color="#35ed00"/></linearGradient></defs>
-<rect width="192" height="192" fill="#fff"/>
-<path fill="url(#leaf)" d="M41 155C25 121 27 80 54 49 77 23 119 14 158 8c1 39-5 84-30 116-21 27-54 43-87 43Z"/>
-<path fill="#fff" d="m141 35-63 51h28l-34 68 77-88h-31z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Eco Voltex favicon</title>
+  <desc id="desc">A green leaf with a bold white lightning bolt through its centre.</desc>
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0.85" x2="1" y2="0.15">
+      <stop offset="0" stop-color="#00a83b"/>
+      <stop offset="0.58" stop-color="#08c52e"/>
+      <stop offset="1" stop-color="#72e500"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <path d="M126 425
+    C91 378 83 310 101 247
+    C128 153 207 83 390 45
+    C386 157 359 259 300 329
+    C254 383 181 425 126 425Z"
+    fill="url(#leaf)"/>
+  <path d="M350 110
+    L205 240
+    L285 240
+    L125 420
+    L185 270
+    L120 270
+    Z"
+    fill="#ffffff"/>
 </svg>
