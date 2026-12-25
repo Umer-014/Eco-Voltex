@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#fff"/><path d="M12 30C14 15 31 6 53 8 49 28 38 41 22 42 14 42 10 37 12 30Z" fill="#16b83b"/><path d="M17 34 44 14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="m34 25-12 19h9l-3 13 17-23h-10l5-9Z" fill="#b6f000" stroke="#168b28" stroke-width="1.2" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Eco Voltex leaf and lightning logo</title>
+  <defs>
+    <linearGradient id="leafGreen" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#39b982"/>
+      <stop offset="1" stop-color="#12b94b"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="76" fill="#fff"/>
+  <path d="M112 378C77 326 83 242 131 169 185 88 286 55 415 42 404 171 368 277 293 342 236 391 159 413 112 378Z" fill="url(#leafGreen)"/>
+  <path d="M137 367 353 127" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/>
+  <path d="m277 184-91 129h66l-43 111 144-174h-77l45-66Z" fill="#fff"/>
+</svg>
