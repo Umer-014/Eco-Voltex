@@ -20,6 +20,7 @@ const links = [
   { url: '/services/Electrical-Installation-Maintenance', changefreq: 'monthly', priority: 0.9 },
   { url: '/services/Emergency-Electrical', changefreq: 'monthly', priority: 0.9 },
   { url: '/services/Emergency-Call-Out', changefreq: 'monthly', priority: 0.9 },
+  { url: '/services/Emergency-Call-Out', changefreq: 'monthly', priority: 0.9 },
   { url: '/services/Fire-alarms', changefreq: 'monthly', priority: 0.8 },
   { url: '/services/CCTV', changefreq: 'monthly', priority: 0.8 },
   { url: '/services/PAT-testing', changefreq: 'monthly', priority: 0.8 },
