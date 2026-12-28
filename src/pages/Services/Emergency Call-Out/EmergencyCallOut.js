@@ -3,8 +3,9 @@ import { Link } from "react-router-dom";
 import Header from "../../../components/Header/Header";
 import Footer from "../../../components/Footer/Footer";
 import PageImage from "../../../components/Images/PageImage";
-import { PhoneCall, Clock3, ShieldCheck, Zap, Flame, Camera, Power, ClipboardCheck, ArrowUpRight, AlertTriangle } from "lucide-react";
+import { Clock3, ShieldCheck, Zap, Flame, Camera, Power, ClipboardCheck, ArrowUpRight, AlertTriangle } from "lucide-react";
 import "../CCTV/CCTV.css";
+import "./EmergencyCallOut.css";
 
 const emergencyTypes = [
   {
