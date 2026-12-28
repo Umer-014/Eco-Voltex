@@ -1,0 +1,30 @@
+/* 24/7 Emergency Call-Out page */
+.ev-callout .ev-callout-kicker{display:inline-flex;align-items:center;gap:8px;color:#15803d;font-size:12px;font-weight:900;letter-spacing:.1em;margin:0 0 12px}
+.ev-callout .ev-callout-visual{background:#061a25;border:1px solid #d6e8dd}
+.ev-callout .ev-callout-visual .cctv-img{aspect-ratio:16/9;object-fit:contain}
+.ev-callout .ev-callout-note{max-width:65ch;margin-top:12px;line-height:1.6}
+.ev-callout .ev-callout-heading{max-width:760px;margin:0 auto 26px;text-align:center}
+.ev-callout .ev-callout-heading>p{color:#667289;margin:10px auto 0;max-width:68ch}
+.ev-callout .ev-callout-types{margin-top:20px}
+.ev-callout .ev-callout-type{height:100%}
+.ev-callout .ev-callout-type>p,.ev-callout .ev-callout-related>p{color:#526170;font-size:14px;line-height:1.7;margin:8px 0 0}
+.ev-callout .ev-callout-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:#eaf7ee;color:#16803d;border:1px solid #cfe7d6;margin-bottom:14px}
+.ev-callout .ev-callout-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.ev-callout .ev-callout-step{background:#fff;border:1px solid #d6e8dd;border-radius:14px;padding:20px;box-shadow:0 6px 18px rgba(15,44,68,.08)}
+.ev-callout .ev-callout-step>span{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#dcfce7;color:#166534;font-weight:900;margin-bottom:14px}
+.ev-callout .ev-callout-step h3{font-size:17px;font-weight:800;color:#0f2c44}
+.ev-callout .ev-callout-step p{font-size:14px;color:#526170;line-height:1.65;margin:8px 0 0}
+.ev-callout .ev-callout-prep{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:center}
+.ev-callout .ev-callout-checklist{line-height:2;margin-top:14px}
+.ev-callout .ev-callout-safety{background:#fff8e8;border:1px solid #f3d28b;border-radius:14px;padding:22px;color:#7c4a03}
+.ev-callout .ev-callout-safety h3{font-size:19px;font-weight:850;margin:10px 0 8px;color:#78350f}
+.ev-callout .ev-callout-safety p{font-size:14px;line-height:1.7;margin:0;color:#713f12}
+.ev-callout .ev-callout-related{display:block;height:100%;text-decoration:none!important}
+.ev-callout .ev-callout-related strong{display:inline-flex;align-items:center;gap:6px;color:#15803d;margin-top:16px;font-size:14px}
+.ev-callout .ev-callout-final{background:#092438;color:#fff;border:0}
+.ev-callout .ev-callout-final-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.ev-callout .ev-callout-final h2{font-size:30px;font-weight:900;color:#fff;margin:0}
+.ev-callout .ev-callout-final p{color:#d4e2e9;margin:8px 0 0}
+.ev-callout .ev-callout-final .ev-callout-kicker{color:#8ee04b}
+@media(max-width:900px){.ev-callout .ev-callout-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ev-callout .ev-callout-prep{grid-template-columns:1fr}}
+@media(max-width:640px){.ev-callout .ev-callout-steps{grid-template-columns:1fr}.ev-callout .ev-callout-final-inner{align-items:flex-start;flex-direction:column}.ev-callout .ev-callout-final h2{font-size:25px}}
