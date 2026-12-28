@@ -239,7 +239,7 @@ export default function EmergencyElectrical() {
             <div className="cctv-col-5">
               <div className="cctv-figure">
                 <PageImage
-                  src="https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1764613919/20251201_2325_Futuristic_Electrical_Emergency_Scene_remix_01kbdjen2vf9w98300a6fphk62_1_aeuopm.png"
+                  src="https://res.cloudinary.com/dug1siluu/image/upload/v1798487960/24_7_Emergency_Electrical_Support_uzgons.png"
                   alt="Emergency electrical response"
                   className="cctv-img"
                   loading="lazy"
