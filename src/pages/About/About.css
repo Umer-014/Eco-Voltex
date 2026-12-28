@@ -405,3 +405,89 @@ button:focus-visible {
     text-align: left;
   }
 }
+
+
+/* Modern About page presentation — aligned with Eco Voltex service pages */
+.about {
+  width: min(1240px, calc(100% - 40px));
+  padding: 34px 0 72px;
+  color: #142b38;
+}
+.about-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(340px, .98fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 64px);
+  padding: clamp(34px, 5vw, 68px);
+  margin: 10px 0 34px;
+  overflow: hidden;
+  border: 1px solid #e0ebe6;
+  border-radius: 24px;
+  background: radial-gradient(circle at 88% 12%, rgba(32,164,90,.12), transparent 34%), linear-gradient(135deg,#f1f8f4 0%,#fff 58%,#edf6f4 100%);
+}
+.about-hero__copy { max-width: 650px; }
+.about-hero__eyebrow,.about-section-kicker {
+  display: inline-flex;
+  color: #147a43;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.about-hero h1 {
+  margin: 18px 0;
+  color: #08283d;
+  font-size: clamp(38px,5vw,62px);
+  font-weight: 850;
+  letter-spacing: -.045em;
+  line-height: 1.06;
+}
+.about-hero h1 span { color: #20a45a; }
+.about-hero__copy > p {
+  max-width: 610px;
+  color: #5d7079;
+  font-size: 17px;
+  line-height: 1.75;
+}
+.about-hero__actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:25px; }
+.about-hero__button {
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  min-height:48px; padding:12px 19px; border:1px solid transparent; border-radius:9px;
+  font-size:14px; font-weight:750; text-decoration:none; transition:transform .16s ease,background .16s ease;
+}
+.about-hero__button:hover { transform:translateY(-2px); text-decoration:none; }
+.about-hero__button--primary { color:#fff; background:#20a45a; }
+.about-hero__button--primary:hover { color:#fff; background:#147a43; }
+.about-hero__button--secondary { color:#08283d; border-color:#cbdcd4; background:#fff; }
+.about-hero__button--secondary:hover { color:#08283d; background:#f7fbf8; }
+.about-hero__proof { display:flex; flex-wrap:wrap; gap:9px 18px; margin-top:24px; }
+.about-hero__proof span { color:#36535e; font-size:12px; font-weight:700; }
+.about-hero__proof span::before { content:"✓"; margin-right:7px; color:#159451; font-weight:900; }
+.about-hero__visual { overflow:hidden; border:1px solid rgba(8,40,61,.1); border-radius:20px; box-shadow:0 24px 55px rgba(8,40,61,.16); }
+.about-hero__visual img { display:block; width:100%; aspect-ratio: 4 / 3; object-fit:cover; }
+.about-intro-panel {
+  max-width:950px; margin:0 auto 54px; padding:10px 20px 18px; text-align:center;
+}
+.about-intro-panel h2 { margin:10px 0 12px; color:#08283d; font-size:clamp(26px,3vw,38px); font-weight:800; letter-spacing:-.03em; }
+.about-intro-panel p { margin:0; color:#5d7079; font-size:16px; line-height:1.8; }
+.about .section { margin:0 0 54px; }
+.about .section__title { color:#08283d; font-size:clamp(26px,3vw,36px); letter-spacing:-.025em; }
+.about .section__text { color:#536b75; text-align:left; line-height:1.8; }
+.about .why-ev { border:1px solid #e0ebe6; border-radius:20px; padding:clamp(24px,4vw,44px); }
+.about .why-ev__card { border-color:#e0ebe6; border-radius:14px; box-shadow:0 8px 24px rgba(8,40,61,.055); }
+.about .ev-testimonials { margin-top:50px; padding:clamp(28px,4vw,48px); border-radius:20px; background:#f1f8f4; }
+.about .ev-section-head h2 { color:#08283d; font-size:clamp(25px,3vw,36px); font-weight:800; }
+.about .ev-testimonial { margin:10px; padding:24px; border:1px solid #e0ebe6; border-radius:14px; background:#fff; }
+@media (max-width: 900px) {
+  .about-hero { grid-template-columns:1fr; }
+  .about-hero__visual { max-width:680px; }
+}
+@media (max-width: 600px) {
+  .about { width:calc(100% - 24px); padding-top:18px; }
+  .about-hero { gap:24px; padding:25px 20px; border-radius:17px; }
+  .about-hero h1 { font-size:clamp(34px,10vw,46px); }
+  .about-hero__copy > p { font-size:15px; }
+  .about-hero__button { width:100%; }
+  .about-intro-panel { padding:0 4px 12px; text-align:left; }
+  .about .why-ev { padding:22px 16px; }
+}
