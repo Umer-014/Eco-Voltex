@@ -3,11 +3,9 @@ import {
   ArrowRight,
   BatteryCharging,
   Building2,
-  CarFront,
   Check,
   ClipboardCheck,
   Home,
-  PlugZap,
   ShieldCheck,
   Sun,
   Zap,
@@ -117,28 +115,14 @@ export default function EVCharging() {
               </p>
             </div>
 
-            <div className="ev-charging__visual" aria-label="Illustration of an electric vehicle charging">
-              <div className="ev-charging__visual-glow" />
-              <div className="ev-charging__visual-topline">
-                <span><ShieldCheck size={17} aria-hidden="true" /> Thoughtfully specified</span>
-                <span className="ev-charging__status-dot">Assessment first</span>
-              </div>
-              <div className="ev-charging__charger">
-                <div className="ev-charging__charger-screen">
-                  <span>READY TO CHARGE</span>
-                  <Zap size={30} aria-hidden="true" />
-                  <strong>EV</strong>
-                </div>
-                <div className="ev-charging__charger-port" />
-              </div>
-              <div className="ev-charging__cable" />
-              <div className="ev-charging__car">
-                <CarFront size={124} strokeWidth={1.25} aria-hidden="true" />
-              </div>
-              <div className="ev-charging__visual-caption">
-                <PlugZap size={19} aria-hidden="true" />
-                <span>Charging that fits your day</span>
-              </div>
+            <div className="ev-charging__visual">
+              <img
+                src="https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1798484774/Eco_Voltex_EV_Charging_Future_f3ujhb.png"
+                alt="Eco Voltex EV charging future"
+                className="ev-charging__visual-image"
+                loading="eager"
+                decoding="async"
+              />
             </div>
           </div>
         </section>

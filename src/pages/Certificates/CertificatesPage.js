@@ -204,33 +204,14 @@ export default function CertificatesPage() {
               </div>
             </div>
 
-            <div className="ev-cert-hero-panel">
-              <div className="ev-cert-hero-panel__top">
-                <span className="ev-cert-hero-panel__symbol">
-                  <FileCheck2 size={30} />
-                </span>
-                <span className="ev-cert-hero-panel__status">
-                  Inspection · Testing · Records
-                </span>
-              </div>
-              <h2>Know the condition of your installation.</h2>
-              <p>
-                Understand what has been inspected, what the results mean and
-                what action may be required next.
-              </p>
-              <div className="ev-cert-hero-panel__rule" />
-              <div className="ev-cert-hero-panel__item">
-                <span>01</span>
-                <div><strong>Assess</strong><small>Understand the property and scope</small></div>
-              </div>
-              <div className="ev-cert-hero-panel__item">
-                <span>02</span>
-                <div><strong>Inspect & test</strong><small>Carry out the relevant checks</small></div>
-              </div>
-              <div className="ev-cert-hero-panel__item">
-                <span>03</span>
-                <div><strong>Report & advise</strong><small>Explain findings and next steps</small></div>
-              </div>
+            <div className="ev-cert-hero-figure">
+              <img
+                src="https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1798484254/Eco_Voltex_Compliance_Certificates_Banner_znum6c.png"
+                alt="Eco Voltex compliance certificates"
+                className="ev-cert-hero-figure__image"
+                loading="eager"
+                decoding="async"
+              />
             </div>
           </div>
         </section>

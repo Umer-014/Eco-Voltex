@@ -52,7 +52,7 @@ const services = [
     text: "EV charging solutions planned around your site and electrical supply.",
     path: "/services/EV-Charging",
     image:
-      "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1792080149/Neon_Green_EV_Charging_Station_didjes.png",
+      "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1798484774/Eco_Voltex_EV_Charging_Future_f3ujhb.png",
   },
   {
     key: "fire",
@@ -92,7 +92,17 @@ const services = [
     text: "Reliable network, digital, and IT infrastructure support for modern enterprises.",
     path: "/services/it-digital-services",
     image:
-      "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1788796506/Gemini_Generated_Image_rb8sr1rb8sr1rb8s_i92ncu.jpg",
+      "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1798484954/Eco_Voltex_Complete_IT_Solutions_yixcja.png",
+  },
+  {
+    key: "certificates",
+    icon: Award,
+    title: "Certificates & Compliance",
+    tag: "Electrical safety",
+    text: "EICRs, installation certificates and practical compliance support for properties and businesses.",
+    path: "/services/Certificates",
+    image:
+      "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1798484254/Eco_Voltex_Compliance_Certificates_Banner_znum6c.png",
   },
 ];
 
@@ -435,29 +445,6 @@ const HeroSection = () => {
           </div>
         </div>
       </section>
-
-      <section className="ev-certificates" aria-labelledby="ev-certificates-title">
-        <div className="ev-shell">
-          <div className="ev-section-head">
-            <span className="ev-kicker">Electrical safety & compliance</span>
-            <h2 id="ev-certificates-title">Electrical Certificates & Compliance</h2>
-            <p>
-              Need an EICR, Electrical Installation Certificate or other
-              electrical compliance documentation? Explore our inspection,
-              testing and certification services for residential and
-              commercial properties.
-            </p>
-            <button
-              className="ev-button ev-button--primary"
-              onClick={() => goTo("/services/Certificates")}
-            >
-              Explore Certificates & Compliance
-              <ArrowUpRight size={18} aria-hidden="true" />
-            </button>
-          </div>
-        </div>
-      </section>
-
 
       <section className="ev-process">
         <div className="ev-shell ev-process__grid">

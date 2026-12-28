@@ -37,8 +37,8 @@ const imageAssets = [
   "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1757602608/ChatGPT_Image_Sep_11_2025_07_56_32_PM_afleph.png",
   "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1757601945/ChatGPT_Image_Sep_11_2025_07_41_31_PM_fzya3v.png",
   "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1757617738/ChatGPT_Image_Sep_12_2025_12_08_49_AM_dwwdn9.png",
-  "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1792080149/Neon_Green_EV_Charging_Station_didjes.png",
-  "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1788796506/Gemini_Generated_Image_rb8sr1rb8sr1rb8s_i92ncu.jpg",
+  "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1798484774/Eco_Voltex_EV_Charging_Future_f3ujhb.png",
+  "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1798484954/Eco_Voltex_Complete_IT_Solutions_yixcja.png",
 ].filter(Boolean);
 
 const cachedImages = new Map();
