@@ -257,7 +257,8 @@ const faqSections = [
   }
 ];
 
-  const [openIndex, setOpenIndex] = useState(null);\n  const [searchTerm, setSearchTerm] = useState("");
+  const [openIndex, setOpenIndex] = useState(null);
+  const [searchTerm, setSearchTerm] = useState("");
 
   const toggleFAQ = (index) => {
     setOpenIndex(openIndex === index ? null : index);
