@@ -506,7 +506,7 @@
   border-radius: 20px;
   background:
     linear-gradient(135deg, rgba(6, 9, 17, 0.08), rgba(6, 9, 17, 0.2)),
-    url("../../../assets/it-hero-bg.jpg") center / contain no-repeat,
+    url("https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1798484954/Eco_Voltex_Complete_IT_Solutions_yixcja.png") center / contain no-repeat,
     #091321;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38), 0 0 28px rgba(141, 198, 63, 0.1);
 }
