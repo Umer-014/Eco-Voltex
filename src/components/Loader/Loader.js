@@ -72,7 +72,6 @@ export default function Loader({ children, minDuration = 1800 }) {
   }, [hidden]);
 
   const reveal = easeOut(progress / 100);
-  const shine = easeOut(Math.max(0, Math.min(1, (progress - 68) / 32)));
   const leaving = progress >= 100 && currentImageReady;
 
   return (
@@ -89,17 +88,10 @@ export default function Loader({ children, minDuration = 1800 }) {
             <div className="loader-glow" />
             <img
               className="loader-logo-image"
-              src="/eco-voltex-header-logo.svg"
+              src="/eco-voltex-loader-draw.svg"
               alt="Eco Voltex"
               fetchPriority="high"
               draggable="false"
-            />
-            <div
-              className="loader-shine"
-              style={{
-                opacity: shine > 0 && shine < 1 ? 1 : 0,
-                transform: `translateX(${-120 + shine * 360}%) skewX(-14deg)`,
-              }}
             />
           </div>
         </div>
