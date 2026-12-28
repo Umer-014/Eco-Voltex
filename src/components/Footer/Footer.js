@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import PageImage from "../Images/PageImage";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./footer.css";
+import { OPEN_EVENT } from "../Consent/CookieConsent";
 import napitLogo from "../../assets/Certification.jpg";
 
 import {
@@ -165,6 +166,13 @@ const Footer = () => {
         {/* Bottom Footer */}
         <div className="text-center mt-4">
           <p className="mb-0">&copy; 2026 Eco Voltex. All Rights Reserved.</p>
+          <button
+            type="button"
+            className="btn btn-link btn-sm text-light"
+            onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}
+          >
+            Cookie settings
+          </button>
         </div>
       </div>
     </footer>

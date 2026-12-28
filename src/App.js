@@ -3,6 +3,7 @@ import { SpeedInsights } from "@vercel/speed-insights/react";
 import { Analytics } from "@vercel/analytics/react";
 import { useEffect } from "react";
 import Loader from "./components/Loader/Loader";
+import CookieConsent from "./components/Consent/CookieConsent";
 import { loadSeasonalEffects, cleanupSeasonalEffects } from "./pages/Pricing Layout/seasonalEffects";
 
 const App = () => {
@@ -17,6 +18,7 @@ const App = () => {
       <Analytics />
       <SpeedInsights />
       <Stack />
+      <CookieConsent />
     </Loader>
   );
 };
