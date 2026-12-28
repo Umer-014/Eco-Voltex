@@ -179,7 +179,7 @@ export default function PatTestingPage() {
             >
               <PageImage
                 src={
-                  "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1757788696/ChatGPT_Image_Sep_13_2025_11_37_58_PM_blssbd.png"
+                  "https://res.cloudinary.com/dug1siluu/image/upload/v1798486464/Neon_PAT_Testing_Excellence_cnzhou.png"
                 }
                 alt="PAT testing in action"
                 loading="lazy"
