@@ -410,7 +410,8 @@ button:focus-visible {
 /* Modern About page presentation — aligned with Eco Voltex service pages */
 .about {
   width: min(1240px, calc(100% - 40px));
-  padding: 34px 0 72px;
+  /* Keep the hero close to the navigation; avoid a large blank band above it. */
+  padding: 6px 0 72px;
   color: #142b38;
 }
 .about-hero {
@@ -418,8 +419,9 @@ button:focus-visible {
   grid-template-columns: minmax(0, 1.02fr) minmax(340px, .98fr);
   align-items: center;
   gap: clamp(28px, 5vw, 64px);
-  padding: clamp(34px, 5vw, 68px);
-  margin: 10px 0 34px;
+  /* Tighter top/bottom padding lifts the copy and image without changing their layout. */
+  padding: clamp(22px, 3vw, 40px) clamp(24px, 4vw, 56px);
+  margin: 0 0 34px;
   overflow: hidden;
   border: 1px solid #e0ebe6;
   border-radius: 24px;
