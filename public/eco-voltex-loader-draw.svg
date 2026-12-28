@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 526 346" role="img" aria-labelledby="title desc">
+<title id="title">Eco Voltex</title>
+<desc id="desc">The Eco Voltex wordmark with its green leaf and lightning bolt, animated as if being drawn.</desc>
+<defs>
+  <linearGradient id="ecoGreen" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#00a83b"/>
+    <stop offset=".52" stop-color="#35d500"/>
+    <stop offset="1" stop-color="#a4ef18"/>
+  </linearGradient>
+  <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <style>
+    .draw {
+      fill-opacity: 0;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: trace 1.45s cubic-bezier(.62,.05,.25,1) forwards, revealFill .35s ease forwards;
+      animation-delay: var(--draw-delay, 0s), var(--fill-delay, 1.05s);
+    }
+    .letters { fill: #073653; stroke: #073653; stroke-width: 1.2; }
+    .symbol { fill: url(#ecoGreen); stroke: #39d900; stroke-width: 1.6; filter: url(#softGlow); }
+    @keyframes trace { to { stroke-dashoffset: 0; } }
+    @keyframes revealFill { to { fill-opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .draw { animation: none; stroke-dashoffset: 0; fill-opacity: 1; }
+    }
+  </style>
+</defs>
+<path class="draw letters" pathLength="1" d="M 434 201 L 464 244 L 431 288 L 451 288 L 473 258 L 495 288 L 516 288 L 484 244 L 515 201 L 495 201 L 475 229 L 471 226 L 455 201 Z M 362 200 L 362 288 L 424 288 L 424 273 L 379 272 L 380 251 L 421 251 L 421 236 L 380 236 L 379 216 L 423 215 L 424 201 Z M 206 201 L 206 288 L 266 288 L 270 276 L 269 272 L 256 273 L 224 271 L 224 201 Z M 6 201 L 43 287 L 62 288 L 91 226 L 101 201 L 82 201 L 54 266 L 51 263 L 26 202 L 22 200 Z M 135 199 L 115 208 L 104 220 L 100 227 L 97 238 L 99 260 L 105 271 L 114 280 L 125 286 L 135 289 L 159 288 L 168 285 L 178 279 L 190 266 L 195 254 L 195 233 L 187 217 L 172 204 L 151 198 Z M 133 214 L 151 212 L 162 215 L 173 225 L 177 231 L 179 240 L 178 253 L 174 261 L 159 273 L 151 275 L 140 275 L 132 273 L 120 263 L 115 255 L 115 233 L 119 226 Z M 29 98 L 29 182 L 98 182 L 98 167 L 47 167 L 45 165 L 46 145 L 93 144 L 93 131 L 47 131 L 45 129 L 45 113 L 48 111 L 97 111 L 97 99 L 85 97 Z M 221 99 L 204 111 L 197 121 L 193 133 L 194 152 L 200 165 L 207 173 L 218 180 L 233 184 L 253 183 L 269 176 L 279 168 L 289 149 L 289 131 L 284 118 L 279 111 L 270 103 L 256 97 L 230 96 Z M 228 111 L 236 109 L 251 110 L 261 115 L 270 126 L 273 135 L 272 149 L 270 154 L 258 166 L 246 170 L 230 169 L 221 164 L 211 152 L 209 144 L 211 127 L 222 115 Z M 174 99 L 159 96 L 138 99 L 130 102 L 122 108 L 111 121 L 107 133 L 108 154 L 113 164 L 121 173 L 128 178 L 143 183 L 161 183 L 178 177 L 190 168 L 189 164 L 181 157 L 171 165 L 163 168 L 149 169 L 140 167 L 127 156 L 123 147 L 123 133 L 125 127 L 134 117 L 142 112 L 154 110 L 163 111 L 172 114 L 180 121 L 190 111 L 182 103 Z" style="--draw-delay:.05s;--fill-delay:1.1s"/>
+<path class="draw symbol" pathLength="1" d="M 495 12 L 437 15 L 381 29 L 354 41 L 340 50 L 325 63 L 315 75 L 306 91 L 300 113 L 300 127 L 304 141 L 303 145 L 293 150 L 283 170 L 274 180 L 268 182 L 272 187 L 273 195 L 269 199 L 270 200 L 272 197 L 274 198 L 274 195 L 278 192 L 281 185 L 294 169 L 298 161 L 307 152 L 341 108 L 372 79 L 399 62 L 410 57 L 412 58 L 383 79 L 350 111 L 284 191 L 262 211 L 260 219 L 303 217 L 304 219 L 263 311 L 258 327 L 308 258 L 370 184 L 323 182 L 322 179 L 326 176 L 345 175 L 388 164 L 403 157 L 422 144 L 436 129 L 446 114 L 454 97 L 475 39 Z M 293 158 L 294 159 L 291 161 L 290 166 L 289 160 Z" style="--draw-delay:.48s;--fill-delay:1.5s"/>
+</svg>
