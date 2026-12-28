@@ -464,7 +464,7 @@ button:focus-visible {
 .about-hero__proof span { color:#36535e; font-size:12px; font-weight:700; }
 .about-hero__proof span::before { content:"✓"; margin-right:7px; color:#159451; font-weight:900; }
 .about-hero__visual { overflow:hidden; border:1px solid rgba(8,40,61,.1); border-radius:20px; box-shadow:0 24px 55px rgba(8,40,61,.16); }
-.about-hero__visual img { display:block; width:100%; aspect-ratio: 4 / 3; object-fit:cover; }
+.about-hero__visual img { display:block; width:100%; height:auto; aspect-ratio: 2 / 1; object-fit:contain; object-position:center; }
 .about-intro-panel {
   max-width:950px; margin:0 auto 54px; padding:10px 20px 18px; text-align:center;
 }
