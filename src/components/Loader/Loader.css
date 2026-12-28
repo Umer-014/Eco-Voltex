@@ -45,6 +45,15 @@
   height: auto;
   object-fit: contain;
   user-select: none;
+  clip-path: inset(0 100% 0 0);
+  animation: eco-voltex-logo-trace 1.9s cubic-bezier(0.55, 0, 0.2, 1) 0.12s forwards;
+}
+
+@keyframes eco-voltex-logo-trace {
+  0% { clip-path: inset(0 100% 0 0); }
+  72% { clip-path: inset(0 0 0 0); }
+  84% { clip-path: inset(0 0 0 0); }
+  100% { clip-path: inset(0 0 0 0); }
 }
 
 @media (max-width: 768px) {
@@ -62,5 +71,9 @@
 @media (prefers-reduced-motion: reduce) {
   .loader-screen {
     transition: none !important;
+  }
+  .loader-logo-image {
+    animation: none;
+    clip-path: none;
   }
 }
