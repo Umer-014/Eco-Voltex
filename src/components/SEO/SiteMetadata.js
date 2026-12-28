@@ -55,7 +55,7 @@ const pages = {
     description:
       "Contact Eco Voltex for urgent call-out enquiries about electrical faults, power failures, fire alarm issues and CCTV problems across London.",
   },
-  "/services/it-digital-services":
+  "/services/it-digital-services": {
     title: "IT & Digital Services for Businesses | Eco Voltex",
     description:
       "Explore Eco Voltex IT and digital services for businesses, including websites, software, cloud, IT support and digital marketing.",
