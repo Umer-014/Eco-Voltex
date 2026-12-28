@@ -98,7 +98,7 @@ const AboutUsPage = () => {
             <p>Eco Voltex supports homeowners, landlords and businesses with electrical installation, inspection, fire safety, security, EV charging and practical digital solutions.</p>
             <div className="about-hero__actions">
               <a className="about-hero__button about-hero__button--primary" href="/contact">Discuss your project <span aria-hidden="true">→</span></a>
-              <a className="about-hero__button about-hero__button--secondary" href="/services">Explore our services</a>
+              <a className="about-hero__button about-hero__button--secondary" href="/services/electrical-installation-maintenance">Explore our services</a>
             </div>
             <div className="about-hero__proof">
               <span>Residential & commercial</span><span>Safety-led approach</span><span>Clear communication</span>
