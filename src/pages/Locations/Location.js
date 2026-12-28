@@ -24,7 +24,7 @@ export default function LocationsPreview() {
 
   const contactHref = "/contact";
   const mapImageUrl =
-    "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1757800346/ChatGPT_Image_Sep_11_2025_01_13_07_PM_jxvdi4.png";
+    "https://res.cloudinary.com/dug1siluu/image/upload/v1798495051/Eco_Voltex_London_Coverage_Map_n5cbgs.png";
 
   const palette = {
     central: "#16a34a",
@@ -634,8 +634,8 @@ export default function LocationsPreview() {
                 loading="eager"
                 decoding="async"
                 priority
-                width="960"
-                height="640"
+                width="1774"
+                height="887"
                 sizes="(max-width: 900px) 100vw, 45vw"
               />
             </figure>
@@ -770,8 +770,8 @@ function styles(palette) {
   .hero h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 42px); font-weight: 800; letter-spacing: -0.02em; }
   .hero p { margin: 0 0 12px; max-width: 900px; color: var(--muted); font-size: clamp(16px, 2.4vw, 18px); }
 
-  .hero-map { margin: 0; }
-  .hero-map img { width: 100%; height: auto; display: block; object-fit: contain; }
+  .hero-map { margin: 0; width: 100%; max-width: 620px; justify-self: end; }
+  .hero-map img { width: 100%; height: auto; max-height: 440px; display: block; object-fit: contain; object-position: center; }
 
   .search { margin-top: 16px; position: relative; text-align: left; }
   .search label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
