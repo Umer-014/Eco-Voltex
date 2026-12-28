@@ -286,7 +286,7 @@ export default function FireAlarmsPremium() {
       document.querySelector('meta[property="og:image"]') ||
       document.createElement("meta");
     ogImg.setAttribute("property", "og:image");
-    ogImg.setAttribute("content", origin + "/images/fire/hero-1600x900.jpg");
+    ogImg.setAttribute("content", "https://res.cloudinary.com/dug1siluu/image/upload/v1798486607/ECO_VOLTEX_Fire_Alarm_Systems_n72fyx.png");
     document.head.appendChild(ogImg);
     var twCard =
       document.querySelector('meta[name="twitter:card"]') ||
@@ -301,10 +301,10 @@ export default function FireAlarmsPremium() {
       preload = document.createElement("link");
       preload.setAttribute("rel", "preload");
       preload.setAttribute("as", "image");
-      preload.setAttribute("href", "/images/fire/hero-1600x900.jpg");
+      preload.setAttribute("href", "https://res.cloudinary.com/dug1siluu/image/upload/v1798486607/ECO_VOLTEX_Fire_Alarm_Systems_n72fyx.png");
       preload.setAttribute(
         "imagesrcset",
-        "/images/fire/hero-1600x900.jpg 1600w"
+        "https://res.cloudinary.com/dug1siluu/image/upload/v1798486607/ECO_VOLTEX_Fire_Alarm_Systems_n72fyx.png 1600w"
       );
       preload.setAttribute("data-ev", "hero-preload");
       document.head.appendChild(preload);
@@ -355,7 +355,7 @@ export default function FireAlarmsPremium() {
       "@type": "ImageObject",
       name: "Eco Voltex Fire Alarm Hero Image",
       contentUrl:
-        "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1759097756/ChatGPT_Image_Sep_29_2025_03_14_50_AM_xruenn.png",
+        "https://res.cloudinary.com/dug1siluu/image/upload/v1798486607/ECO_VOLTEX_Fire_Alarm_Systems_n72fyx.png",
       caption:
         "Clean UK fire alarm detector with tidy FP red cabling and labelled trunking",
       width: 1600,
@@ -766,7 +766,7 @@ export default function FireAlarmsPremium() {
                   loading="eager"
                   decoding="async"
                   priority
-                  src="https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1759097756/ChatGPT_Image_Sep_29_2025_03_14_50_AM_xruenn.png"
+                  src="https://res.cloudinary.com/dug1siluu/image/upload/v1798486607/ECO_VOLTEX_Fire_Alarm_Systems_n72fyx.png"
                   width="1600"
                   height="900"
                   alt="Clean UK fire alarm detector with tidy FP red cabling and labelled trunking"
