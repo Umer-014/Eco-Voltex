@@ -47,23 +47,6 @@
   user-select: none;
 }
 
-.loader-shine {
-  position: absolute;
-  z-index: 2;
-  top: 8%;
-  bottom: 8%;
-  left: -35%;
-  width: 24%;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.72),
-    transparent
-  );
-  mix-blend-mode: screen;
-  pointer-events: none;
-}
-
 @media (max-width: 768px) {
   .loader-stage {
     width: min(82vw, 420px);
