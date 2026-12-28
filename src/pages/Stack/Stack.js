@@ -12,6 +12,7 @@ import ScrollToTop from "../../components/Top/ScrollToTop";
 import LiveChat from '../../components/Chat Icon/LiveChat';
 import ElectricalServices from "../Services/Electrical Installation & Maintenance/ElectricalServices";
 import EmergencyElectrical from "../Services/Electrical Installation & Maintenance/EmergencyElectrical";
+import EmergencyCallOut from "../Services/Emergency Call-Out/EmergencyCallOut";
 import BookNow from "../Pricing Layout/BookNow";
 import Feedback from "../Feedback/Feedback";
 import ITDigitalServices from "../Services/IT & Digital Services/ITDigitalServices";
@@ -40,6 +41,8 @@ const Stack = () => {
         <Route path="/faq" element={<FAQPage />} />
         <Route path="/services/Electrical-Installation-Maintenance" element={<ElectricalServices />} />
         <Route path="/services/Emergency-Electrical" element={<EmergencyElectrical />} />
+        <Route path="/services/Emergency-Call-Out" element={<EmergencyCallOut />} />
+        <Route path="/services/emergency-call-out" element={<Navigate to="/services/Emergency-Call-Out" replace />} />
         <Route path="/services/emergency-electrical" element={<Navigate to="/services/Emergency-Electrical" replace />} />
         <Route path="/services/IT-Digital-Services" element={<ITDigitalServices />} />
         <Route path="/services/EV-Charging" element={<EVCharging />} />
