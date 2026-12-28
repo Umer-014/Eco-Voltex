@@ -178,51 +178,6 @@ export default function FireAlarmsPremium() {
     [audience]
   );
 
-  // Helpers
-  const validUKPostcode = function (pc) {
-    if (!pc) return false;
-    var s = pc.trim().toUpperCase();
-    var re =
-      /^(GIR ?0AA|(?:(?:[A-PR-UWYZ][0-9]{1,2}|[A-PR-UWYZ][A-HK-Y][0-9]{1,2}|[A-PR-UWYZ][0-9][A-HJKPS-UW]|[A-PR-UWYZ][A-HK-Y][0-9][ABEHMNPRV-Y]) ?[0-9][ABD-HJLN-UW-Z]{2}))$/i;
-    return re.test(s);
-  };
-
-  const formatPostcode = function (pc) {
-    var s = (pc || "").toUpperCase().replace(/\s+/g, "");
-    return s.length > 3 ? s.slice(0, s.length - 3) + " " + s.slice(-3) : s;
-  };
-
-  const inCoverage = function (pc) {
-    var s = (pc || "").toUpperCase().replace(/\s+/g, "");
-    var allowed = [
-      "E",
-      "EC",
-      "N",
-      "NW",
-      "W",
-      "WC",
-      "SE",
-      "SW",
-      "BR",
-      "CR",
-      "DA",
-      "EN",
-      "HA",
-      "IG",
-      "KT",
-      "TW",
-      "UB",
-      "SM",
-      "RM",
-      "WD",
-      "SL",
-      "AL",
-    ];
-    for (var i = 0; i < allowed.length; i++) {
-      if (s.indexOf(allowed[i]) === 0) return true;
-    }
-    return false;
-  };
 
 
 
