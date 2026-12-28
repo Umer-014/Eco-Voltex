@@ -154,6 +154,30 @@ const faqSections = [
   },
 
   {
+    category: "EV Charger Installation",
+    faqs: [
+      { question: "Do you install EV chargers at homes and workplaces?", answer: "We can assess home and workplace charging projects across our service area. The recommended setup depends on the electrical supply, parking arrangement, cable route and charging requirements." },
+      { question: "Will my electrical supply or consumer unit need an upgrade?", answer: "Not always. We assess the existing installation and available capacity first. If additional work is needed, we explain the options and agree the scope with you before proceeding." },
+      { question: "Can you install a charger if I have solar panels?", answer: "In some cases, an EV charger can be integrated with solar or battery equipment. Compatibility depends on the products and system configuration, which we can review during the site assessment." }
+    ]
+  },
+  {
+    category: "Emergency Electrical & Call-Out",
+    faqs: [
+      { question: "Can I contact Eco Voltex about an urgent electrical fault?", answer: "Yes. Contact our team and explain the issue, your location and any immediate safety concerns. We will discuss availability and the appropriate next step." },
+      { question: "What should I do if I smell burning or see sparks?", answer: "Keep away from the affected equipment. If it is safe to do so, isolate the relevant circuit at the consumer unit. Do not touch exposed or damaged wiring. If there is smoke or fire, leave the property and call 999." },
+      { question: "Does the 24/7 call-out service cover every type of fault?", answer: "The call-out service is intended for urgent property and electrical issues. Availability, response arrangements and the work required are confirmed when you contact us." }
+    ]
+  },
+  {
+    category: "IT & Digital Solutions",
+    faqs: [
+      { question: "What IT and digital services do you offer?", answer: "Our digital services include business websites, web applications, custom software, business systems, cloud solutions, IT support and digital consultancy." },
+      { question: "Can you build a website or a custom business system?", answer: "Yes. We can discuss your objectives, required features, integrations and ongoing support needs before recommending an appropriate solution." },
+      { question: "Do you provide ongoing IT support and maintenance?", answer: "Support options depend on the systems and level of assistance required. Contact us with details of your setup and we can discuss a suitable arrangement." }
+    ]
+  },
+  {
     category: "Pricing & Quotations",
     faqs: [
       {
@@ -234,37 +258,64 @@ const faqSections = [
   }
 ];
 
-  const [openIndex, setOpenIndex] = useState(null);
+  const [openIndex, setOpenIndex] = useState(null);\n  const [searchTerm, setSearchTerm] = useState("");
 
   const toggleFAQ = (index) => {
     setOpenIndex(openIndex === index ? null : index);
   };
 
+  const normalizedSearch = searchTerm.trim().toLowerCase();
+  const visibleSections = faqSections
+    .map((section) => ({
+      ...section,
+      faqs: section.faqs.filter((faq) =>
+        `${faq.question} ${typeof faq.answer === "string" ? faq.answer : ""}`.toLowerCase().includes(normalizedSearch)
+      ),
+    }))
+    .filter((section) => section.faqs.length > 0);
+
   return (
     <>
-    <Header />
-    <div className="faq-container">
-      <h1 className="faq-title">Frequently Asked Questions</h1>
-      {faqSections.map((section, sectionIndex) => (
-        <div key={sectionIndex} className="faq-section">
-          <h3 className="faq-category">{section.category}</h3>
-          <div className="faq-list">
-            {section.faqs.map((faq, index) => (
-              <div key={index} className="faq-item">
-                <button className="faq-question" onClick={() => toggleFAQ(sectionIndex + "-" + index)}>
-                  {faq.question}
-                  {openIndex === sectionIndex + "-" + index ? <FaChevronUp /> : <FaChevronDown />}
-                </button>
-                <div className={`faq-answer ${openIndex === sectionIndex + "-" + index ? "open" : ""}`}>
-                  <p>{faq.answer}</p>
-                </div>
-              </div>
-            ))}
+      <Header />
+      <main className="faq-page">
+        <section className="faq-hero">
+          <div className="faq-hero__inner">
+            <span className="faq-eyebrow">Eco Voltex · Help & guidance</span>
+            <h1>Frequently asked <span>questions.</span></h1>
+            <p>Clear answers about our electrical, compliance, fire safety, security, EV charging and digital services.</p>
+            <label className="faq-search">
+              <span className="faq-search__icon" aria-hidden="true">⌕</span>
+              <input type="search" value={searchTerm} onChange={(event) => setSearchTerm(event.target.value)} placeholder="Search questions, services or topics..." aria-label="Search frequently asked questions" />
+              {searchTerm && <button type="button" onClick={() => setSearchTerm("")} aria-label="Clear search">Clear</button>}
+            </label>
+            <div className="faq-hero__meta"><span>{faqSections.length} helpful categories</span><span>Practical answers from Eco Voltex</span></div>
           </div>
+        </section>
+        <div className="faq-content">
+          <div className="faq-content__heading"><div><span className="faq-eyebrow">How can we help?</span><h2>Browse by topic</h2></div><p>{normalizedSearch ? `Showing results for “${searchTerm.trim()}”` : "Choose a topic below or search for a specific question."}</p></div>
+          {visibleSections.length === 0 ? (
+            <div className="faq-empty"><h3>No matching questions found</h3><p>Try a different keyword or contact our team and we’ll help point you in the right direction.</p><a href="/contact">Contact Eco Voltex <span aria-hidden="true">→</span></a></div>
+          ) : visibleSections.map((section) => (
+            <section key={section.category} className="faq-section">
+              <h2 className="faq-category">{section.category}</h2>
+              <div className="faq-list">
+                {section.faqs.map((faq, index) => {
+                  const itemId = `${section.category}-${index}`;
+                  const isOpen = openIndex === itemId;
+                  return (
+                    <article key={faq.question} className={`faq-item ${isOpen ? "is-open" : ""}`}>
+                      <h3><button className="faq-question" type="button" aria-expanded={isOpen} onClick={() => toggleFAQ(itemId)}><span>{faq.question}</span><span className="faq-question__icon" aria-hidden="true">{isOpen ? "−" : "+"}</span></button></h3>
+                      <div className="faq-answer" hidden={!isOpen}><div className="faq-answer__content">{faq.answer}</div></div>
+                    </article>
+                  );
+                })}
+              </div>
+            </section>
+          ))}
+          <section className="faq-contact"><div><span className="faq-eyebrow">Still need help?</span><h2>Talk to the Eco Voltex team.</h2><p>Tell us about your property, project or question. We’ll help you understand the next step.</p></div><div className="faq-contact__actions"><a href="/contact" className="faq-contact__button faq-contact__button--primary">Contact our team <span aria-hidden="true">→</span></a><a href="/book-now" className="faq-contact__button">Request a booking</a></div></section>
         </div>
-      ))}
-    </div>
-    <Footer />
+      </main>
+      <Footer />
     </>
   );
 };
