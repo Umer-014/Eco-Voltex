@@ -769,3 +769,48 @@
     animation-duration: 0.01ms !important;
   }
 }
+
+
+/* Keep the certificates banner beside the hero copy on desktop. */
+.ev-cert-hero__grid {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(28px, 4vw, 52px);
+  align-items: center;
+}
+
+.ev-cert-hero__content {
+  min-width: 0;
+}
+
+.ev-cert-hero-figure {
+  min-width: 0;
+  width: 100%;
+  align-self: center;
+}
+
+.ev-cert-hero-figure__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 980px) {
+  .ev-cert-hero__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: 28px;
+  }
+}
+
+@media (max-width: 700px) {
+  .ev-cert-hero__grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .ev-cert-hero-figure__image {
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+  }
+}
