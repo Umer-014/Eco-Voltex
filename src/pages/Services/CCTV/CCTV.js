@@ -226,11 +226,11 @@ export default function EcoVoltexCctvPagePreview() {
             </div>
 
             {/* RIGHT */}
-            <div className="cctv-figure" style={{ marginLeft:"auto" }}>
+            <div className="cctv-figure cctv-solutions-figure" style={{ marginLeft:"auto" }}>
               <PageImage
                 src="https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1757775249/ChatGPT_Image_Sep_13_2025_07_52_01_PM_n8opip.png"
                 alt="CCTV solutions"
-                className="cctv-img"
+                className="cctv-img cctv-solutions-img"
                 loading="lazy"
                 decoding="async"
               />
