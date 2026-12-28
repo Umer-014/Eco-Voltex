@@ -88,7 +88,7 @@ export default function Loader({ children, minDuration = 1800 }) {
             <div className="loader-glow" />
             <img
               className="loader-logo-image"
-              src="/eco-voltex-loader-draw.svg"
+              src="/eco-voltex-header-logo.svg"
               alt="Eco Voltex"
               fetchPriority="high"
               draggable="false"
