@@ -150,12 +150,8 @@ export default function FireAlarmsPremium() {
 
   // State
   const [audience, setAudience] = React.useState("business");
-  const [consent, setConsent] = React.useState(null);
   const [, setActiveSection] = React.useState("value");
 
-  // Focus management for dialog
-  const dialogRef = React.useRef(null);
-  const lastFocusedRef = React.useRef(null);
 
   // Restore saved prefs
   React.useEffect(function () {
@@ -163,8 +159,6 @@ export default function FireAlarmsPremium() {
     try {
       var a = window.localStorage.getItem("ev_audience");
       if (a === "home" || a === "business") setAudience(a);
-      var c = window.localStorage.getItem("ev_consent");
-      if (c === "accepted" || c === "rejected") setConsent(c);
     } catch (err) {}
   }, []);
 
@@ -386,62 +380,6 @@ export default function FireAlarmsPremium() {
     };
   }, []);
 
-  // Trap focus when consent dialog is open
-  React.useEffect(
-    function () {
-      if (typeof document === "undefined") return;
-      if (consent !== null) return;
-
-      // Save last focused
-      lastFocusedRef.current = document.activeElement;
-
-      // Focus first button when dialog mounts
-      var firstBtn = dialogRef.current
-        ? dialogRef.current.querySelector("button")
-        : null;
-      if (firstBtn) firstBtn.focus();
-
-      // Make the main content inert for SR users
-      var main = document.querySelector("main.ev");
-      if (main) main.setAttribute("aria-hidden", "true");
-
-      var handleKeydown = function (e) {
-        if (!dialogRef.current) return;
-        if (e.key === "Tab") {
-          var focusables = dialogRef.current.querySelectorAll(
-            'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
-          );
-          var list = Array.prototype.slice.call(focusables);
-          if (list.length === 0) return;
-          var first = list[0],
-            last = list[list.length - 1];
-          if (e.shiftKey && document.activeElement === first) {
-            last.focus();
-            e.preventDefault();
-          } else if (!e.shiftKey && document.activeElement === last) {
-            first.focus();
-            e.preventDefault();
-          }
-        }
-        if (e.key === "Escape") {
-          setConsent("rejected");
-          try {
-            if (typeof window !== "undefined")
-              window.localStorage.setItem("ev_consent", "rejected");
-          } catch (err) {}
-        }
-      };
-
-      document.addEventListener("keydown", handleKeydown);
-      return function cleanup() {
-        document.removeEventListener("keydown", handleKeydown);
-        if (main) main.removeAttribute("aria-hidden");
-        if (lastFocusedRef.current && lastFocusedRef.current.focus)
-          lastFocusedRef.current.focus();
-      };
-    },
-    [consent]
-  );
   // --- Design tokens (inline-friendly) ---
   const colors = {
     navy: "#0B1624",
