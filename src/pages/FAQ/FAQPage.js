@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./FAQPage.css"
-import { FaChevronDown, FaChevronUp } from "react-icons/fa"; // Icons for expand/collapse
 import Header from "../../components/Header/Header";
 import Footer from "../../components/Footer/Footer";
 
