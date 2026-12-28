@@ -106,7 +106,7 @@ const AboutUsPage = () => {
           </div>
           <div className="about-hero__visual">
             <PageImage
-              src="https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1757342482/ChatGPT_Image_Sep_8_2025_07_33_54_PM_pkgwsr.png"
+              src="https://res.cloudinary.com/dug1siluu/image/upload/v1798493117/Eco_Voltex__Trusted_Energy_Solutions_cfbpdu.png"
               alt="Eco Voltex electrical and property services"
               loading="eager"
               decoding="async"
