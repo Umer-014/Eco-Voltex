@@ -122,6 +122,8 @@ export default function Loader({ children, minDuration = 1800 }) {
                 style={{ width: `${progress}%` }}
               />
             </div>
+
+            <p className="loader-status">LOADING ECO VOLTEX...</p>
           </div>
         </div>
       )}

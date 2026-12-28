@@ -13,7 +13,7 @@ const App = () => {
   }, []);
 
   return (
-    <Loader minDuration={500}>
+    <Loader minDuration={1000}>
       <Analytics />
       <SpeedInsights />
       <Stack />
