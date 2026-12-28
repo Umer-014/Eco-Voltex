@@ -5,7 +5,8 @@
 }
 .faq-page *, .faq-page *::before, .faq-page *::after { box-sizing:border-box; }
 .faq-hero {
-  padding:clamp(54px,7vw,88px) 24px;
+  /* Keep the FAQ heading close to the shared navigation, matching the About page. */
+  padding:clamp(30px,3.5vw,44px) 24px 64px;
   background:radial-gradient(ellipse at 82% 12%,rgba(32,164,90,.13),transparent 35%),linear-gradient(135deg,#f1f8f4 0%,#fff 58%,#edf6f4 100%);
   border-bottom:1px solid var(--faq-border);
 }
