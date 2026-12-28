@@ -669,3 +669,44 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Hero artwork: preserve the complete branded image without cropping. */
+.ev-charging__visual {
+  min-width: 0;
+  min-height: 0;
+  background: #08283d;
+}
+
+.ev-charging__visual-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 900px) {
+  .ev-charging__hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    gap: 30px;
+  }
+
+  .ev-charging__visual {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .ev-charging__visual {
+    min-height: 0;
+    padding: 0;
+  }
+
+  .ev-charging__visual-image {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+  }
+}
