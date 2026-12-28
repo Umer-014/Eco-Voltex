@@ -452,3 +452,108 @@
     justify-content: center;
   }
 }
+
+/* Two-column hero to match the other Eco Voltex service pages. */
+.it-hero {
+  text-align: left;
+  padding: 64px 0 56px;
+  background:
+    radial-gradient(ellipse at 78% 18%, rgba(141, 198, 63, 0.12), transparent 38%),
+    linear-gradient(135deg, rgba(6, 9, 17, 0.98), rgba(8, 20, 31, 0.96));
+}
+
+.it-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 54px);
+}
+
+.it-hero-copy {
+  min-width: 0;
+}
+
+.it-hero-title {
+  max-width: 680px;
+  font-size: clamp(2.35rem, 4.2vw, 3.5rem);
+  line-height: 1.12;
+}
+
+.it-hero-subtitle {
+  max-width: 600px;
+  margin: 0 0 28px;
+  margin-left: 0;
+  margin-right: 0;
+  line-height: 1.65;
+}
+
+.it-filter-wrapper {
+  justify-content: flex-start;
+}
+
+.it-filter-bar {
+  max-width: 100%;
+}
+
+.it-filter-btn {
+  padding: 10px 16px;
+}
+
+.it-hero-visual {
+  width: 100%;
+  min-height: 330px;
+  border: 1px solid rgba(141, 198, 63, 0.28);
+  border-radius: 20px;
+  background:
+    linear-gradient(135deg, rgba(6, 9, 17, 0.08), rgba(6, 9, 17, 0.2)),
+    url("../../../assets/it-hero-bg.jpg") center / contain no-repeat,
+    #091321;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38), 0 0 28px rgba(141, 198, 63, 0.1);
+}
+
+@media (max-width: 868px) {
+  .it-hero {
+    padding: 52px 0 42px;
+  }
+
+  .it-hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: 24px;
+  }
+
+  .it-hero-title {
+    font-size: clamp(2rem, 4vw, 2.6rem);
+  }
+
+  .it-hero-visual {
+    min-height: 260px;
+  }
+
+  .it-filter-btn {
+    padding: 9px 12px;
+    font-size: 0.84rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .it-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .it-hero-copy {
+    text-align: left;
+  }
+
+  .it-hero-visual {
+    min-height: 220px;
+  }
+
+  .it-filter-wrapper {
+    justify-content: flex-start;
+  }
+
+  .it-filter-bar {
+    justify-content: flex-start;
+  }
+}
