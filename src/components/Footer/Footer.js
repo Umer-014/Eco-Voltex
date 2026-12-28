@@ -17,6 +17,7 @@ import {
 const footerServices = [
   { to: "/services/Electrical-Installation-Maintenance", label: "Electrical Installation & Maintenance" },
   { to: "/services/Emergency-Electrical", label: "Emergency Electrical Services" },
+  { to: "/services/Emergency-Call-Out", label: "24/7 Emergency Call-Out" },
   { to: "/services/EV-Charging", label: "EV Charger Installation" },
   { to: "/services/PAT-testing", label: "PAT Testing Services" },
   { to: "/services/Fire-alarms", label: "Fire Alarm Services" },
