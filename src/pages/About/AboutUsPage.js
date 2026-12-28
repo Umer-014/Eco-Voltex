@@ -91,23 +91,34 @@ const AboutUsPage = () => {
     <>
       <Header />
       <main className="about max-wrap" role="main">
-        <h1 className="about__title">About Us</h1>
-
-        <p className="about__intro">
-          Welcome to{" "}
-          <a href="/about" className="about__link">
-            <strong>Eco Voltex</strong>
-          </a>
-          , your trusted partner for professional electrical services in the UK.
-          With a strong commitment to excellence, safety, and sustainability, we
-          offer cutting-edge solutions for residential, commercial, and
-          industrial clients{" "}
-          <a href="/contact" className="about__link">
-            <strong>24/7</strong>
-          </a>
-          . Our goal is to help you create energy-efficient, secure, and
-          future-ready environments.
-        </p>
+        <section className="about-hero" aria-labelledby="about-hero-title">
+          <div className="about-hero__copy">
+            <span className="about-hero__eyebrow">About Eco Voltex · London & surrounding areas</span>
+            <h1 id="about-hero-title">Powering properties with <span>safer, smarter solutions.</span></h1>
+            <p>Eco Voltex supports homeowners, landlords and businesses with electrical installation, inspection, fire safety, security, EV charging and practical digital solutions.</p>
+            <div className="about-hero__actions">
+              <a className="about-hero__button about-hero__button--primary" href="/contact">Discuss your project <span aria-hidden="true">→</span></a>
+              <a className="about-hero__button about-hero__button--secondary" href="/services">Explore our services</a>
+            </div>
+            <div className="about-hero__proof">
+              <span>Residential & commercial</span><span>Safety-led approach</span><span>Clear communication</span>
+            </div>
+          </div>
+          <div className="about-hero__visual">
+            <PageImage
+              src="https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1757342482/ChatGPT_Image_Sep_8_2025_07_33_54_PM_pkgwsr.png"
+              alt="Eco Voltex electrical and property services"
+              loading="eager"
+              decoding="async"
+              priority
+            />
+          </div>
+        </section>
+        <div className="about-intro-panel">
+          <span className="about-section-kicker">Who we are</span>
+          <h2>One team for essential property services.</h2>
+          <p>Welcome to <strong>Eco Voltex</strong>, your partner for professional property electrical and technology services. We combine practical experience with a focus on safety, dependable workmanship and solutions suited to each property. From a single inspection to a wider commercial project, we aim to make the process clear from the first conversation through to completion.</p>
+        </div>
 
         <section className="section" aria-labelledby="our-services">
           <h2 id="our-services" className="section__title">
