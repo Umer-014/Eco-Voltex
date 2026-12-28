@@ -256,36 +256,44 @@ export default function ITDigitalServices() {
 
         <div className="it-main-content">
           <section className="it-hero">
-            <div className="it-container">
-              <div className="it-subbadge-pill">
-                <Sparkles size={14} className="it-pill-icon" />
-                <span>YOUR DIGITAL PARTNER FOR GROWTH</span>
-              </div>
+            <div className="it-container it-hero-grid">
+              <div className="it-hero-copy">
+                <div className="it-subbadge-pill">
+                  <Sparkles size={14} className="it-pill-icon" />
+                  <span>YOUR DIGITAL PARTNER FOR GROWTH</span>
+                </div>
 
-              <h1 className="it-hero-title">
-                COMPLETE <span className="it-text-gradient">IT & DIGITAL</span>{" "}
-                SOLUTIONS
-              </h1>
+                <h1 className="it-hero-title">
+                  COMPLETE <span className="it-text-gradient">IT & DIGITAL</span>{" "}
+                  SOLUTIONS
+                </h1>
 
-              <p className="it-hero-subtitle">
-                One Company. Complete Digital Solutions to Grow Your Business.
-              </p>
+                <p className="it-hero-subtitle">
+                  One Company. Complete Digital Solutions to Grow Your Business.
+                </p>
 
-              <div className="it-filter-wrapper">
-                <div className="it-filter-bar">
-                  {categories.map((cat) => (
-                    <button
-                      key={cat.id}
-                      className={`it-filter-btn ${
-                        activeFilter === cat.id ? "active" : ""
-                      }`}
-                      onClick={() => setActiveFilter(cat.id)}
-                    >
-                      {cat.label}
-                    </button>
-                  ))}
+                <div className="it-filter-wrapper">
+                  <div className="it-filter-bar">
+                    {categories.map((cat) => (
+                      <button
+                        key={cat.id}
+                        className={`it-filter-btn ${
+                          activeFilter === cat.id ? "active" : ""
+                        }`}
+                        onClick={() => setActiveFilter(cat.id)}
+                      >
+                        {cat.label}
+                      </button>
+                    ))}
+                  </div>
                 </div>
               </div>
+
+              <div
+                className="it-hero-visual"
+                role="img"
+                aria-label="Digital technology, software and connected systems"
+              />
             </div>
           </section>
 
