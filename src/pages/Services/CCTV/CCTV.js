@@ -180,7 +180,7 @@ export default function EcoVoltexCctvPagePreview() {
             <div className="cctv-col-5">
               <div className="cctv-figure">
                 <PageImage
-                  src="https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1757790538/ChatGPT_Image_Sep_14_2025_12_08_45_AM_lmyc78.png"
+                  src="https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1757775249/ChatGPT_Image_Sep_13_2025_07_52_01_PM_n8opip.png"
                   alt="CCTV installation and monitoring preview"
                   className="cctv-img"
                   loading="lazy"
