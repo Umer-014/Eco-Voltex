@@ -11,6 +11,7 @@ const services = [
     label: "Electrical Installation & Maintenance",
   },
   { to: "/services/Emergency-Electrical", label: "Emergency Electrical Services" },
+  { to: "/services/Emergency-Call-Out", label: "24/7 Emergency Call-Out" },
   { to: "/services/EV-Charging", label: "EV Charger Installation" },
   { to: "/services/Fire-alarms", label: "Fire Alarm Systems" },
   { to: "/services/CCTV", label: "CCTV & Security Systems" },
