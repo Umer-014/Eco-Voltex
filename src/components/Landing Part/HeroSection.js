@@ -45,6 +45,16 @@ const services = [
       "https://res.cloudinary.com/dug1siluu/image/upload/f_auto,q_auto/v1764613919/20251201_2325_Futuristic_Electrical_Emergency_Scene_remix_01kbdjen2vf9w98300a6fphk62_1_aeuopm.png",
   },
   {
+    key: "emergency-callout",
+    icon: Siren,
+    title: "24/7 Emergency Call-Out",
+    tag: "Urgent support",
+    text: "Contact our team about urgent electrical faults, power failures and site issues.",
+    path: "/services/Emergency-Call-Out",
+    image:
+      "https://res.cloudinary.com/dug1siluu/image/upload/v1798488024/Eco_Voltex_24_7_Emergency_Response_sv1gyx.png",
+  },
+  {
     key: "ev-charging",
     icon: BatteryCharging,
     title: "EV Charger Installation",
