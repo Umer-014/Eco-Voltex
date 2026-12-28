@@ -73,6 +73,7 @@ html,body{background:var(--soft)}
 .card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 34px rgba(10,35,60,.09);padding:18px}
 .card h3{margin:2px 0 6px;font-size:18px;font-weight:900;color:var(--ink)}
 
+@media(max-width:420px){ .hero h1{font-size:32px !important;overflow-wrap:anywhere} }
 .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -89,7 +90,7 @@ html,body{background:var(--soft)}
 .step .icon{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:rgba(122,215,240,.15);color:#7AD7F0;margin-bottom:6px}
 .step .banner{margin:10px 0 0;border-radius:12px;overflow:hidden;border:1px solid #2B5170}
 
-.thumb{width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.thumb{min-width:0;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:200px;gap:12px}
 .gallery img{width:100%;height:100%;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
@@ -559,7 +560,7 @@ export default function FireAlarmsPremium() {
   // --- Grid (CSS grid via inline style) ---
   const grid2 = {
     display: "grid",
-    gridTemplateColumns: "1fr 1fr",
+    gridTemplateColumns: "minmax(0, 1fr) minmax(0, 1fr)",
     gap: 16,
   };
 
@@ -645,7 +646,9 @@ export default function FireAlarmsPremium() {
             <div
               style={{
                 display: "grid",
-                gridTemplateColumns: isNarrow ? "1fr" : "1.2fr 1fr",
+                gridTemplateColumns: isNarrow
+                  ? "minmax(0, 1fr)"
+                  : "minmax(0, 1.2fr) minmax(0, 1fr)",
                 gap: isNarrow ? 14 : 22,
                 alignItems: "center",
               }}
@@ -796,7 +799,7 @@ export default function FireAlarmsPremium() {
             <div
               style={{
                 display: "grid",
-                gridTemplateColumns: isNarrow ? "1fr" : "1.2fr 1fr",
+                gridTemplateColumns: isNarrow ? "minmax(0, 1fr)" : "minmax(0, 1.2fr) minmax(0, 1fr)",
                 gap: isNarrow ? 14 : 22,
                 alignItems: "stretch",
               }}
@@ -808,7 +811,7 @@ export default function FireAlarmsPremium() {
                   style={{
                     display: "grid",
                     gridTemplateColumns: isNarrow
-                      ? "1fr"
+                      ? "minmax(0, 1fr)"
                       : "repeat(auto-fit, minmax(220px, 1fr))",
                     gap: "16px",
                   }}
@@ -1009,7 +1012,7 @@ export default function FireAlarmsPremium() {
                 ...grid2,
                 marginTop: 16,
                 display: "grid",
-                gridTemplateColumns: isNarrow ? "1fr" : "1fr 1fr",
+                gridTemplateColumns: isNarrow ? "minmax(0, 1fr)" : "minmax(0, 1fr) minmax(0, 1fr)",
                 gap: isNarrow ? 14 : 16,
                 alignItems: "start",
               }}
@@ -1057,7 +1060,7 @@ export default function FireAlarmsPremium() {
                   aria-hidden={!isNarrow}
                   style={{
                     display: isNarrow ? "grid" : "none",
-                    gridTemplateColumns: "1fr",
+                    gridTemplateColumns: "minmax(0, 1fr)",
                     gap: 10,
                     marginTop: 8,
                   }}
@@ -1123,7 +1126,7 @@ export default function FireAlarmsPremium() {
                   aria-hidden={!isNarrow}
                   style={{
                     display: isNarrow ? "grid" : "none",
-                    gridTemplateColumns: "1fr",
+                    gridTemplateColumns: "minmax(0, 1fr)",
                     gap: 10,
                     marginTop: 8,
                   }}
@@ -1211,7 +1214,7 @@ export default function FireAlarmsPremium() {
               className="mt-12"
               style={{
                 display: "grid",
-                gridTemplateColumns: isNarrow ? "1fr" : "1fr 320px",
+                gridTemplateColumns: isNarrow ? "minmax(0, 1fr)" : "minmax(0, 1fr) 320px",
                 gap: isNarrow ? 14 : 16,
                 alignItems: isNarrow ? "start" : "stretch",
               }}
@@ -1293,7 +1296,7 @@ export default function FireAlarmsPremium() {
                 <div
                   style={{
                     display: isNarrow ? "grid" : "none",
-                    gridTemplateColumns: "1fr",
+                    gridTemplateColumns: "minmax(0, 1fr)",
                     gap: 10,
                   }}
                 >
@@ -1411,7 +1414,7 @@ export default function FireAlarmsPremium() {
               style={{
                 display: "grid",
                 gridTemplateColumns: isNarrow
-                  ? "1fr"
+                  ? "minmax(0, 1fr)"
                   : "repeat(4, minmax(0, 1fr))",
                 gap: isNarrow ? 12 : 16,
                 alignItems: "start",
@@ -1605,7 +1608,7 @@ export default function FireAlarmsPremium() {
               style={{
                 display: "grid",
                 // 👇 4 columns on desktop, 2 columns on mobile
-                gridTemplateColumns: isNarrow ? "1fr 1fr" : "repeat(4, 1fr)",
+                gridTemplateColumns: isNarrow ? "minmax(0, 1fr) minmax(0, 1fr)" : "repeat(4, 1fr)",
                 gap: isNarrow ? 12 : 20,
                 alignItems: "start",
               }}
@@ -1812,7 +1815,7 @@ export default function FireAlarmsPremium() {
               <div
                 style={{
                   display: isNarrow ? "grid" : "none",
-                  gridTemplateColumns: "1fr",
+                  gridTemplateColumns: "minmax(0, 1fr)",
                   gap: 10,
                 }}
               >
@@ -1959,7 +1962,7 @@ export default function FireAlarmsPremium() {
               <div
                 style={{
                   display: isNarrow ? "grid" : "none",
-                  gridTemplateColumns: "1fr",
+                  gridTemplateColumns: "minmax(0, 1fr)",
                   gap: 10,
                 }}
               >

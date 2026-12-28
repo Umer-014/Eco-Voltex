@@ -574,6 +574,17 @@
   }
 }
 
+@media (max-width: 900px) {
+  .ev-charging__hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    gap: 30px;
+  }
+
+  .ev-charging__visual {
+    min-height: 0;
+  }
+}
+
 @media (max-width: 680px) {
   .ev-charging__container {
     width: min(100% - 36px, 520px);
@@ -684,17 +695,6 @@
   aspect-ratio: 16 / 10;
   object-fit: contain;
   object-position: center;
-}
-
-@media (max-width: 900px) {
-  .ev-charging__hero-grid {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
-    gap: 30px;
-  }
-
-  .ev-charging__visual {
-    min-height: 0;
-  }
 }
 
 @media (max-width: 680px) {

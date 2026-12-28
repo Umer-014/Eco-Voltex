@@ -260,7 +260,7 @@ const HeroSection = () => {
   const [isLoading, setIsLoading] = useState(true);
 
   // API Gateway Base URL configuration
-  const API_BASE = process.env.REACT_APP_API_GATEWAY_URL;
+  const API_BASE = process.env.REACT_APP_API_GATEWAY_URL || "";
   const CLEAN_BASE = API_BASE?.endsWith("/") ? API_BASE : `${API_BASE}/`;
 
   useEffect(() => {

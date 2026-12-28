@@ -804,7 +804,7 @@ export default function PatTestingPage() {
 
               <div className="ev-actions ev-mt-16">
                 <a
-                  href="/sample.pdf"
+                  href="/pdf.pdf"
                   className="ev-btn ev-btn--primary"
                   style={{ textDecoration: "none", color: "white" }}
                 >

@@ -4,7 +4,7 @@ import Footer from "../../components/Footer/Footer";
 import "./feedback.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 
-const API_BASE = process.env.REACT_APP_API_GATEWAY_URL;
+const API_BASE = process.env.REACT_APP_API_GATEWAY_URL || "";
 const CLEAN_BASE = API_BASE.endsWith("/") ? API_BASE : `${API_BASE}/`;
 
 const Feedback = () => {
