@@ -44,7 +44,7 @@ export default function EmergencyElectrical() {
     setPcResult(
       inCoverage(postcode)
         ? "You're in our regular coverage. Urgent attendance usually available."
-        : "Likely covered — tell us your address and we’ll confirm availability."
+        : "Likely covered, tell us your address and we’ll confirm availability."
     );
   };
 
@@ -94,7 +94,7 @@ export default function EmergencyElectrical() {
       name: "Priority Call-Out (1 hr)",
       tag: "Best Value",
       price: "from £169",
-      meta: "Attend, make safe, diagnose — first hour",
+      meta: "Attend, make safe, diagnose, first hour",
       bullets: [
         "Critical circuits triaged (POS, lighting, servers)",
         "Temporary restoration where safe",
@@ -142,7 +142,7 @@ export default function EmergencyElectrical() {
     },
     {
       title: "Free Estimates",
-      text: "Clear, honest pricing with quotes provided upfront — no hidden extras.",
+      text: "Clear, honest pricing with quotes provided upfront, no hidden extras.",
     },
     {
       title: "12-Month Guarantee",
@@ -255,7 +255,7 @@ export default function EmergencyElectrical() {
         <section id="how" className="cctv-section">
           <div className="cctv-container">
             <h2 className="cctv-h2" style={{ textAlign: "center" }}>
-              Call Around Or Call Us — 1-Hour Response & Quote Over The Phone
+              Call Around Or Call Us: 1-Hour Response & Quote Over The Phone
             </h2>
 
             <ol className="how-grid" aria-label="How emergency call-outs work">
@@ -401,7 +401,7 @@ export default function EmergencyElectrical() {
         <section id="features" className="cctv-section cctv-soft">
           <div className="cctv-container">
             <h2 className="cctv-h2">
-              24/7 Emergency Electrician in London — Fast & Affordable
+              24/7 Emergency Electrician in London: Fast & Affordable
             </h2>
 
             <div className="features-grid cctv-mt-16" aria-label="Key benefits">
@@ -451,7 +451,7 @@ export default function EmergencyElectrical() {
                   ],
                   [
                     "Dispatch & Arrival",
-                    "Tools and safety gear mobilised — we aim to arrive within the advised window.",
+                    "Tools and safety gear mobilised, we aim to arrive within the advised window.",
                   ],
                   [
                     "Diagnosis & Action Plan",

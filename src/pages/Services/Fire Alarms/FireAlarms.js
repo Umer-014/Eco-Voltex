@@ -181,7 +181,7 @@ export default function FireAlarmsPremium() {
     var prevTitle = document.title;
 
     // Title & description
-    document.title = "Fire Alarm Services | Eco Voltex — London";
+    document.title = "Fire Alarm Services | Eco Voltex | London";
     var descEl = document.querySelector('meta[name="description"]');
     if (!descEl) {
       descEl = document.createElement("meta");
@@ -214,7 +214,7 @@ export default function FireAlarmsPremium() {
     ogTitle.setAttribute("property", "og:title");
     ogTitle.setAttribute(
       "content",
-      "Fire Alarm Services | Eco Voltex — London"
+      "Fire Alarm Services | Eco Voltex | London"
     );
     document.head.appendChild(ogTitle);
     var ogDesc =
@@ -289,7 +289,7 @@ export default function FireAlarmsPremium() {
           name: "What categories exist?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Non-domestic: L1–L5 (life), P1–P2 (property), M (manual). Domestic/HMO: Grades A/C/D/F with LD1–LD3 coverage.",
+            text: "Non-domestic: L1-L5 (life), P1-P2 (property), M (manual). Domestic/HMO: Grades A/C/D/F with LD1-LD3 coverage.",
           },
         },
       ],
@@ -553,7 +553,7 @@ export default function FireAlarmsPremium() {
                 <p className="lead">
                   Brand-level delivery for life and property protection. Neat
                   cabling, correct siting, precise commissioning, and clear
-                  documentation — to <b>BS 5839-1</b> (non-domestic) and{" "}
+                  documentation, to <b>BS 5839-1</b> (non-domestic) and{" "}
                   <b>BS 5839-6</b> (domestic/HMO). London and nearby counties.
                 </p>
 
@@ -685,7 +685,7 @@ export default function FireAlarmsPremium() {
               Why Eco Voltex
             </h2>
             <p className="small mt-8">
-              Clarity, neatness, and compliance — delivered with minimal
+              Clarity, neatness, and compliance: delivered with minimal
               disruption.
             </p>
 
@@ -712,7 +712,7 @@ export default function FireAlarmsPremium() {
                   {[
                     [
                       "Neat by default",
-                      "Tidy containment, correct clips, labelled devices — snags minimised.",
+                      "Tidy containment, correct clips, labelled devices, snags minimised.",
                     ],
                     [
                       "Risk-led design",
@@ -808,7 +808,7 @@ export default function FireAlarmsPremium() {
               }}
             >
               <h2 id="essentials-title" style={h2}>
-                Fire Alarms — The Complete Essentials
+                Fire Alarms: The Complete Essentials
               </h2>
             </div>
 
@@ -913,7 +913,7 @@ export default function FireAlarmsPremium() {
               {/* BS 5839-1 (non-domestic) */}
               <div style={card}>
                 <p style={{ ...h3 }} id="ess-bs1">
-                  Standards &amp; categories — BS 5839-1 (non-domestic)
+                  Standards &amp; categories: BS 5839-1 (non-domestic)
                 </p>
 
                 {/* Desktop/tablet table */}
@@ -983,7 +983,7 @@ export default function FireAlarmsPremium() {
               {/* BS 5839-6 (domestic/HMO) */}
               <div style={card}>
                 <p style={{ ...h3 }} id="ess-bs6">
-                  Standards &amp; categories — BS 5839-6 (domestic/HMO)
+                  Standards &amp; categories: BS 5839-6 (domestic/HMO)
                 </p>
 
                 {/* Desktop/tablet table */}
@@ -1059,7 +1059,7 @@ export default function FireAlarmsPremium() {
               <ul style={list} aria-labelledby="ess-design">
                 <li>
                   <b>Detector siting/spacing:</b> ~<b>7.5 m</b> smoke, ~
-                  <b>5.3 m</b> heat (std ceilings) — adjust for
+                  <b>5.3 m</b> heat (std ceilings), adjust for
                   beams/vents/slopes.
                 </li>
                 <li>
@@ -1099,7 +1099,7 @@ export default function FireAlarmsPremium() {
               System comparison
             </h2>
             <p className="small mt-6">
-              Don’t worry — after survey we’ll confirm which type fits your
+              Don’t worry, after survey we’ll confirm which type fits your
               building and budget.
             </p>
 
@@ -1294,7 +1294,7 @@ export default function FireAlarmsPremium() {
               className="m-0"
               style={{ fontSize: 32, fontWeight: 900 }}
             >
-              How we deliver — step by step
+              How we deliver: step by step
             </h2>
             <p className="muted mt-6">
               Scope + drawings upfront, so you know exactly what you’re getting
@@ -1554,7 +1554,7 @@ export default function FireAlarmsPremium() {
                         src={sectorImages[i]}
                         alt={
                           item[0] +
-                          " — representative interior or corridor (no faces)"
+                          ", representative interior or corridor (no faces)"
                         }
                         style={{
                           width: "100%",
@@ -1592,7 +1592,7 @@ export default function FireAlarmsPremium() {
               <div className="card">
                 <h3>Non-domestic (BS 5839-1)</h3>
                 <ul className="list list--disc">
-                  <li>Life categories L1–L5 • Property P1–P2 • Manual M</li>
+                  <li>Life categories L1-L5 • Property P1-P2 • Manual M</li>
                   <li>Six-weekly servicing (maximum interval)</li>
                   <li>Zone charts, logbook, certificates issued</li>
                 </ul>
@@ -1600,7 +1600,7 @@ export default function FireAlarmsPremium() {
               <div className="card">
                 <h3>Domestic/HMO (BS 5839-6)</h3>
                 <ul className="list list--disc">
-                  <li>Grades A/C/D/F • LD1–LD3 coverage</li>
+                  <li>Grades A/C/D/F • LD1-LD3 coverage</li>
                   <li>weekly user tests; Grade A weekly routine</li>
                   <li>HMO: council-ready paperwork provided</li>
                 </ul>
@@ -1627,7 +1627,7 @@ export default function FireAlarmsPremium() {
         <section id="docs" className="section" aria-labelledby="docs-title">
           <div className="container">
             <h2 id="docs-title" className="h2">
-              What you receive — documentation pack
+              What you receive: documentation pack
             </h2>
             <p className="small mt-6">
               Clear records for compliance and handover.
@@ -1780,7 +1780,7 @@ export default function FireAlarmsPremium() {
         >
           <div className="container">
             <h2 id="maint-title" className="h2">
-              Maintenance overview — what we check
+              Maintenance overview: what we check
             </h2>
             <p className="small mt-6">
               Snapshot of typical non-domestic servicing (scope varies by
@@ -1929,19 +1929,19 @@ export default function FireAlarmsPremium() {
                 ],
                 [
                   "What categories exist?",
-                  "Non-domestic: L1–L5 (life), P1–P2 (property), M (manual). Domestic/HMO: Grades A/C/D/F with LD1–LD3 coverage.",
+                  "Non-domestic: L1-L5 (life), P1-P2 (property), M (manual). Domestic/HMO: Grades A/C/D/F with LD1-LD3 coverage.",
                 ],
                 [
-                  "I don’t know what system I need — how do I start?",
+                  "I don’t know what system I need, how do I start?",
                   "Book a survey. We’ll assess your building and usage, then recommend the right category/grade with a clear written scope.",
                 ],
                 [
                   "Do you provide certificates?",
-                  "Yes — design/installation/commissioning and maintenance certificates, plus a logbook and zone chart.",
+                  "Yes, design/installation/commissioning and maintenance certificates, plus a logbook and zone chart.",
                 ],
                 [
                   "Do you offer monitoring?",
-                  "Yes — via an Alarm Receiving Centre (ARC) with confirmed-alarm protocols and keyholder notification. We do not autodial the Fire & Rescue Service; attendance policies vary by brigade.",
+                  "Yes, via an Alarm Receiving Centre (ARC) with confirmed-alarm protocols and keyholder notification. We do not autodial the Fire & Rescue Service; attendance policies vary by brigade.",
                 ],
               ].map(function (item) {
                 return (

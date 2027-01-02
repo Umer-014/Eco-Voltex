@@ -44,7 +44,7 @@ const Header = () => {
         <Link to="/" className="logo" aria-label="Eco Voltex home">
           <PageImage
             src="/eco-voltex-header-logo.svg"
-            alt="Eco Voltex – Professional Electrical Contractors"
+            alt="Eco Voltex: Professional Electrical Contractors"
             className="logo-image"
             priority
           />

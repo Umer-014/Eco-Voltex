@@ -121,7 +121,7 @@ const services = [
 const standards = [
   {
     title: "BS 7671",
-    text: "Requirements for Electrical Installations — the relevant requirements are considered for electrical installation work and certification.",
+    text: "Requirements for Electrical Installations. The relevant requirements are considered for electrical installation work and certification.",
   },
   {
     title: "BS 5839",

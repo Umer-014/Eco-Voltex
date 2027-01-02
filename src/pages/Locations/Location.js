@@ -373,7 +373,7 @@ export default function LocationsPreview() {
         id: "greater",
         title: "Greater London",
         blurb:
-          "Extending our expertise to Greater London — the same professional service just outside the city centre.",
+          "Extending our expertise to Greater London, the same professional service just outside the city centre.",
         areas: [
           "Bromley (borough-wide)",
           "Croydon",
@@ -402,12 +402,12 @@ export default function LocationsPreview() {
         blurb:
           "We also serve neighbouring counties with the same eco-friendly, professional approach.",
         areas: [
-          "Surrey — Guildford, Epsom, Weybridge, Walton-on-Thames, Esher",
-          "Berkshire — Reading, Slough, Windsor, Ascot",
-          "Hampshire — Basingstoke, Farnborough, Aldershot",
-          "Essex — Romford, Brentwood, Chigwell, Loughton",
-          "Kent — Dartford, Sevenoaks, Orpington borders",
-          "Hertfordshire — Watford, Bushey, Borehamwood",
+          "Surrey: Guildford, Epsom, Weybridge, Walton-on-Thames, Esher",
+          "Berkshire: Reading, Slough, Windsor, Ascot",
+          "Hampshire: Basingstoke, Farnborough, Aldershot",
+          "Essex: Romford, Brentwood, Chigwell, Loughton",
+          "Kent: Dartford, Sevenoaks, Orpington borders",
+          "Hertfordshire: Watford, Bushey, Borehamwood",
         ],
       },
     ],
@@ -496,7 +496,7 @@ export default function LocationsPreview() {
                 Eco Voltex delivers reliable, professional, and sustainable
                 electrical solutions across Greater London and neighbouring
                 counties. Our certified electricians are ready to power your
-                projects with precision — wherever you are.
+                projects with precision, wherever you are.
               </p>
 
               {/* Area search */}

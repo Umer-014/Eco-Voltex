@@ -44,7 +44,7 @@ export default function ElectricalServices() {
     setPcResult(
       inCoverage(postcode)
         ? "You're in our regular coverage. We can usually survey within a few days."
-        : "Likely covered — tell us your address and we’ll confirm availability."
+        : "Likely covered, tell us your address and we’ll confirm availability."
     );
   };
 
@@ -54,7 +54,7 @@ export default function ElectricalServices() {
       name: "Lighting Installations",
       tag: "Popular",
       price: "from £149",
-      meta: "Indoor & outdoor lighting — LED, feature & security",
+      meta: "Indoor & outdoor lighting, LED, feature & security",
       bullets: [
         "Design & positioning advice",
         "Neat second-fix and clean finish",
@@ -184,7 +184,7 @@ export default function ElectricalServices() {
               </h1>
               <p className="cctv-hero-sub">
                 Safe, efficient and compliant electrical work for homes and
-                businesses — from new lighting and additional sockets to
+                businesses, from new lighting and additional sockets to
                 consumer unit upgrades and full rewiring.
               </p>
 
@@ -260,7 +260,7 @@ export default function ElectricalServices() {
         {/* SOLUTIONS */}
         <section id="solutions" className="cctv-section">
           <h2 className="cctv-h2" style={{ textAlign: "center" }}>
-            Professional Electrical Installations — Homes & Businesses
+            Professional Electrical Installations: Homes & Businesses
           </h2>
 
           <div
@@ -283,7 +283,7 @@ export default function ElectricalServices() {
                 }}
               >
                 <div className="cctv-card">
-                  <p className="cctv-h3">Lighting — Indoor & Outdoor</p>
+                  <p className="cctv-h3">Lighting: Indoor & Outdoor</p>
                   <ul className="cctv-list cctv-list--disc cctv-mt-8">
                     <li>Ambient, task & feature lighting (LED)</li>
                     <li>Security and landscape lighting</li>
@@ -388,7 +388,7 @@ export default function ElectricalServices() {
                 {[
                   [
                     "Initial Contact & Assessment",
-                    "Tell us what you need — we’ll advise on urgency and next steps.",
+                    "Tell us what you need, we’ll advise on urgency and next steps.",
                   ],
                   [
                     "Survey & Design",
@@ -569,7 +569,7 @@ export default function ElectricalServices() {
                   <li>Electricity at Work Regulations 1989 (EAWR)</li>
                 </ul>
                 <p className="cctv-meta cctv-mt-8">
-                  General guidance — specific requirements confirmed on survey.
+                  General guidance, specific requirements confirmed on survey.
                 </p>
               </div>
               <div className="cctv-card">

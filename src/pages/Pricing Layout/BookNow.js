@@ -15,9 +15,9 @@ const PRICING = {
       model: "select_banded",
       bands: [
         { key: "studio", label: "Studio Flat", price: 89 },
-        { key: "1-2", label: "1–2 Bedrooms", price: 99 },
-        { key: "3-4", label: "3–4 Bedrooms", price: 129 },
-        { key: "5-6", label: "5–6 Bedrooms", price: 159 },
+        { key: "1-2", label: "1-2 Bedrooms", price: 99 },
+        { key: "3-4", label: "3-4 Bedrooms", price: 129 },
+        { key: "5-6", label: "5-6 Bedrooms", price: 159 },
       ],
       addons: [],
     },
@@ -43,7 +43,7 @@ const PRICING = {
       ],
     },
     PAT_Residential: {
-      name: "PAT Testing – Residential",
+      name: "PAT Testing: Residential",
       domain: "Residential",
       model: "quantity_banded_with_extra",
       unit: "appliances",
@@ -57,7 +57,7 @@ const PRICING = {
       addons: [],
     },
     PAT_Commercial: {
-      name: "PAT Testing – Commercial",
+      name: "PAT Testing: Commercial",
       domain: "Commercial",
       model: "quantity_banded_with_extra",
       unit: "appliances",
@@ -97,7 +97,7 @@ const PRICING = {
       addons: [],
     },
     Part_P: {
-      name: "Part P – Certificate & LABC Notification",
+      name: "Part P: Certificate & LABC Notification",
       domain: "",
       model: "select_banded",
       bands: [{ key: "reissue", label: "Reissue of certificate", price: 85 }],
@@ -114,10 +114,10 @@ const PRICING = {
           min: 110,
           max: 130,
         },
-        { key: "medium", label: "Medium (2–4 circuits)", min: 140, max: 170 },
+        { key: "medium", label: "Medium (2-4 circuits)", min: 140, max: 170 },
         {
           key: "large",
-          label: "Larger (5–8 circuits or CU change)",
+          label: "Larger (5-8 circuits or CU change)",
           min: 180,
           max: 220,
         },
@@ -125,7 +125,7 @@ const PRICING = {
       addons: [],
     },
     Fire_Alarm_Residential: {
-      name: "Fire Alarm Certificate – Residential (BS 5839-6)",
+      name: "Fire Alarm Certificate: Residential (BS 5839-6)",
       domain: "Residential",
       model: "quantity_banded_with_extra",
       unit: "detectors",
@@ -139,7 +139,7 @@ const PRICING = {
       addons: [],
     },
     Fire_Alarm_Commercial: {
-      name: "Fire Alarm Certificate – Commercial (BS 5839-1)",
+      name: "Fire Alarm Certificate: Commercial (BS 5839-1)",
       domain: "Commercial",
       model: "quantity_banded",
       unit: "detectors",
@@ -430,7 +430,7 @@ export default function BookNow() {
       `Name: ${customer.name}`,
       `Phone: +44${customer.phone}`,
       `Address: ${customer.address}`,
-      `Eco Voltex – Booking Request`,
+      `Eco Voltex: Booking Request`,
       `Domain: ${domain}`,
       `Services:`,
       ...selectedServices.flatMap((k) => {
@@ -703,7 +703,7 @@ export default function BookNow() {
                           {svc.bands.length === 1 ? (
                             <>
                               <p className="cctv-label">
-                                {svc.bands[0].label} —{" "}
+                                {svc.bands[0].label}:{" "}
                                 {currency(svc.bands[0].price)}
                               </p>
 
@@ -733,7 +733,7 @@ export default function BookNow() {
                               >
                                 {svc.bands.map((b) => (
                                   <option key={b.key} value={b.key}>
-                                    {b.label} — {currency(b.price)}
+                                    {b.label}: {currency(b.price)}
                                   </option>
                                 ))}
                               </select>
@@ -811,7 +811,7 @@ export default function BookNow() {
                           >
                             {svc.options.map((o) => (
                               <option key={o.key} value={o.key}>
-                                {o.label} — {currency(o.min)}–{currency(o.max)}
+                                {o.label}: {currency(o.min)}-{currency(o.max)}
                               </option>
                             ))}
                           </select>

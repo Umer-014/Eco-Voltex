@@ -62,7 +62,7 @@ export default function PatTestingPage() {
                   color: "var(--ev-primary-800)",
                 }}
               >
-                PAT Testing Done Right — <span>Safe, Compliant</span> & Reliable
+                PAT Testing Done Right: <span>Safe, Compliant</span> & Reliable
               </h1>
 
               <ul style={{ marginTop: 16, paddingLeft: 18 }}>
@@ -239,7 +239,7 @@ export default function PatTestingPage() {
                   inbox by 8am.”
                 </blockquote>
                 <figcaption className="ev-meta">
-                  — Operations Manager, Coworking
+                  Operations Manager, Coworking
                 </figcaption>
               </figure>
               <figure className="ev-card">
@@ -248,7 +248,7 @@ export default function PatTestingPage() {
                   exams was perfect.”
                 </blockquote>
                 <figcaption className="ev-meta">
-                  — School Business Leader
+                  School Business Leader
                 </figcaption>
               </figure>
               <figure className="ev-card">
@@ -257,7 +257,7 @@ export default function PatTestingPage() {
                   from the team.”
                 </blockquote>
                 <figcaption className="ev-meta">
-                  — FM for Retail Group
+                  FM for Retail Group
                 </figcaption>
               </figure>
             </div>
@@ -530,7 +530,7 @@ export default function PatTestingPage() {
                       IT rarely moved (desktops, photocopiers, fax)
                     </td>
                     <td data-label="Formal Visual Inspection">
-                      2–4&nbsp;years
+                      2-4&nbsp;years
                     </td>
                     <td data-label="Combined Inspection &amp; Test">
                       None if Class&nbsp;II; otherwise up to 5&nbsp;years
@@ -540,10 +540,10 @@ export default function PatTestingPage() {
                     <td data-label="Environment">Low-Risk Commercial</td>
                     <td data-label="Equipment">Extension leads / adaptors</td>
                     <td data-label="Formal Visual Inspection">
-                      6&nbsp;months–4&nbsp;years (risk-based)
+                      6&nbsp;months-4&nbsp;years (risk-based)
                     </td>
                     <td data-label="Combined Inspection &amp; Test">
-                      1–5&nbsp;years (risk-based)
+                      1-5&nbsp;years (risk-based)
                     </td>
                   </tr>
 
@@ -556,7 +556,7 @@ export default function PatTestingPage() {
                       hand-held)
                     </td>
                     <td data-label="Formal Visual Inspection">
-                      2–4&nbsp;years
+                      2-4&nbsp;years
                     </td>
                     <td data-label="Combined Inspection &amp; Test">
                       Not normally required
@@ -569,7 +569,7 @@ export default function PatTestingPage() {
                       items)
                     </td>
                     <td data-label="Formal Visual Inspection">
-                      6–12&nbsp;months
+                      6-12&nbsp;months
                     </td>
                     <td data-label="Combined Inspection &amp; Test">
                       Not normally required
@@ -581,10 +581,10 @@ export default function PatTestingPage() {
                       Earthed Class&nbsp;I (eg kettles, some floor cleaners)
                     </td>
                     <td data-label="Formal Visual Inspection">
-                      6–12&nbsp;months
+                      6-12&nbsp;months
                     </td>
                     <td data-label="Combined Inspection &amp; Test">
-                      1–2&nbsp;years
+                      1-2&nbsp;years
                     </td>
                   </tr>
                   <tr>
@@ -593,10 +593,10 @@ export default function PatTestingPage() {
                       Cables, leads, plugs, battery chargers
                     </td>
                     <td data-label="Formal Visual Inspection">
-                      6&nbsp;months–4&nbsp;years (depends on use)
+                      6&nbsp;months-4&nbsp;years (depends on use)
                     </td>
                     <td data-label="Combined Inspection &amp; Test">
-                      1–5&nbsp;years (depends on connected equipment)
+                      1-5&nbsp;years (depends on connected equipment)
                     </td>
                   </tr>
                 </tbody>
@@ -723,7 +723,7 @@ export default function PatTestingPage() {
           <div className="ev-container">
             <h2 className="ev-h2">Transparent Pricing (No VAT)</h2>
             <p className="ev-body ev-mt-8">
-              Aligned with London norms — clear packages that protect small jobs
+              Aligned with London norms: clear packages that protect small jobs
               and reward larger sites. Out-of-hours: +20%.
             </p>
 
@@ -747,7 +747,7 @@ export default function PatTestingPage() {
 
               <div className="ev-card ev-card--accent">
                 <p className="ev-strong">Growing Teams</p>
-                <p className="ev-meta">31–100 items</p>
+                <p className="ev-meta">31-100 items</p>
                 <p className="ev-price">
                   £120 + £2
                   <span className="ev-price__suffix">/item over 30</span>
@@ -767,7 +767,7 @@ export default function PatTestingPage() {
 
               <div className="ev-card">
                 <p className="ev-strong">Large & Multi-Site</p>
-                <p className="ev-meta">101–250+ items</p>
+                <p className="ev-meta">101-250+ items</p>
                 <p className="ev-price">
                   from £1.50<span className="ev-price__suffix">/item</span>
                 </p>
@@ -961,11 +961,11 @@ export default function PatTestingPage() {
                     (5th Edition, 2020)
                   </li>
                   <li>
-                    BS EN 50678:2020 — Verification of protective measures after
+                    BS EN 50678:2020: Verification of protective measures after
                     repair
                   </li>
                   <li>
-                    BS EN 50699:2020 — Recurrent tests of electrical equipment
+                    BS EN 50699:2020, Recurrent tests of electrical equipment
                   </li>
                   <li>Electricity at Work Regulations 1989</li>
                 </ul>
@@ -1000,7 +1000,7 @@ export default function PatTestingPage() {
                 ],
                 [
                   "How Often Should I Retest?",
-                  "Intervals are risk-based: environment, equipment class, usage, user competence and history. Typical ranges are 3–48 months. We’ll agree an appropriate schedule during your survey.",
+                  "Intervals are risk-based: environment, equipment class, usage, user competence and history. Typical ranges are 3-48 months. We’ll agree an appropriate schedule during your survey.",
                 ],
                 [
                   "Will Testing Disrupt Our Work?",
@@ -1084,7 +1084,7 @@ export default function PatTestingPage() {
                   name: "How Often Should I PAT Test?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Intervals are risk-based, considering environment, equipment class, usage and history. Typical ranges are 3–48 months; we confirm an appropriate schedule during your survey.",
+                    text: "Intervals are risk-based, considering environment, equipment class, usage and history. Typical ranges are 3-48 months; we confirm an appropriate schedule during your survey.",
                   },
                 },
               ],

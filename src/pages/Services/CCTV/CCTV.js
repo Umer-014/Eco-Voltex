@@ -22,7 +22,7 @@ export default function EcoVoltexCctvPagePreview() {
     setPcResult(
       inCoverage(postcode)
         ? "You're in our regular coverage. We can usually survey within a few days."
-        : "Likely covered — tell us your address and we’ll confirm availability."
+        : "Likely covered, tell us your address and we’ll confirm availability."
     );
   };
 
@@ -67,10 +67,10 @@ export default function EcoVoltexCctvPagePreview() {
 
   const businessPlans = [
     {
-      name: "Small Business 4–6",
+      name: "Small Business 4-6",
       tag: "Best Value",
       price: "from £1,099",
-      meta: "4–6× 4MP/8MP PoE + NVR (2–4TB)",
+      meta: "4-6× 4MP/8MP PoE + NVR (2-4TB)",
       bullets: [
         "Entrances, POS & stock areas",
         "AI analytics (line/vehicle)",
@@ -79,10 +79,10 @@ export default function EcoVoltexCctvPagePreview() {
       ],
     },
     {
-      name: "Retail Focus 6–8",
+      name: "Retail Focus 6-8",
       tag: "Retail",
       price: "from £1,399",
-      meta: "6–8× 4MP/8MP PoE + NVR (4TB)",
+      meta: "6-8× 4MP/8MP PoE + NVR (4TB)",
       bullets: [
         "Till & aisle coverage",
         "Incident tagging",
@@ -91,7 +91,7 @@ export default function EcoVoltexCctvPagePreview() {
       ],
     },
     {
-      name: "Professional 8–16+",
+      name: "Professional 8-16+",
       tag: "Tailored",
       price: "from £1,799",
       meta: "Mixed optics, multi-site ready",
@@ -108,7 +108,7 @@ export default function EcoVoltexCctvPagePreview() {
 
   /* Feature list for "What You Get" (same content, nicer UI) */
   const featureItems = [
-    { icon:"🔭", title:"4MP–8MP (2K–4K)", text:"True WDR and low-light colour for clarity day and night." },
+    { icon:"🔭", title:"4MP-8MP (2K-4K)", text:"True WDR and low-light colour for clarity day and night." },
     { icon:"🧠", title:"Smart Detection", text:"Human/vehicle, line-crossing and intrusion analytics." },
     { icon:"🔐", title:"Secure Access", text:"Mobile & web viewing with roles and two-factor options." },
     { icon:"🗄️", title:"Hardened NVR", text:"Locked admin, strong passwords, network segmentation." },
@@ -135,8 +135,8 @@ export default function EcoVoltexCctvPagePreview() {
           <div className="cctv-container cctv-grid cctv-grid-12 cctv-align-center">
             <div className="cctv-col-7">
               <h1 id="hero-title" className="cctv-h1">CCTV Security Solutions For London Homes &amp; Businesses</h1>
-              <p className="cctv-hero-sub">Design-led CCTV with 4K clarity, smart analytics and secure remote viewing — installed neatly and tuned to your risks.</p>
-              <p className="cctv-hero-proof">“Neatest cabling I’ve seen. Clear 4K coverage of tills &amp; doors.” — Store Manager, E2 ★★★★★</p>
+              <p className="cctv-hero-sub">Design-led CCTV with 4K clarity, smart analytics and secure remote viewing, installed neatly and tuned to your risks.</p>
+              <p className="cctv-hero-proof">“Neatest cabling I’ve seen. Clear 4K coverage of tills &amp; doors.” Store Manager, E2 ★★★★★</p>
 
               <div className="cctv-row" role="tablist" aria-label="Audience selector">
                 <button
@@ -305,7 +305,7 @@ export default function EcoVoltexCctvPagePreview() {
           <div className="cctv-container cctv-grid cctv-grid-2">
             <div className="cctv-card">
               <p className="cctv-h3">Storage &amp; Retention</p>
-              <p className="cctv-mt-8">Typical retention: <b>14–30 days</b> (homes/SMEs) or <b>30–60+ days</b> (higher risk). We balance resolution, frame rate, motion activity and budget.</p>
+              <p className="cctv-mt-8">Typical retention: <b>14-30 days</b> (homes/SMEs) or <b>30-60+ days</b> (higher risk). We balance resolution, frame rate, motion activity and budget.</p>
               <ul className="cctv-list cctv-list--disc cctv-mt-8">
                 <li>Event-based recording to extend retention</li>
                 <li>Health alerts for camera/disk issues (where supported)</li>
@@ -400,7 +400,7 @@ export default function EcoVoltexCctvPagePreview() {
                   <li>Privacy masks for neighbours/public areas where appropriate</li>
                   <li>Limit access to authorised users; keep access logs where needed</li>
                 </ul>
-                <p className="cctv-meta cctv-mt-8">General information only — specifics confirmed on survey. Not legal advice.</p>
+                <p className="cctv-meta cctv-mt-8">General information only, specifics confirmed on survey. Not legal advice.</p>
               </div>
               <div className="cctv-card">
                 <p className="cctv-strong">Data Protection (Business)</p>
