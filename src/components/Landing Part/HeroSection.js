@@ -322,9 +322,6 @@ const HeroSection = () => {
             animate="visible"
             variants={fadeUp}
           >
-            <span className="ev-kicker">
-              
-            </span>
             <h1 id="ev-hero-title">
               Safer, smarter electrical work for London properties.
             </h1>
@@ -407,8 +404,8 @@ const HeroSection = () => {
               One trusted contractor for the whole site.
             </h2>
             <p>
-              Clear routes into every core service, with strong visuals and
-              quick actions for visitors who already know what they need.
+              Electrical, fire, security and IT work for homes, landlords and
+              businesses across London. Choose a service to see what is included.
             </p>
           </div>
 

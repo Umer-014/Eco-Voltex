@@ -1,0 +1,38 @@
+/* Shared content layout: one type scale and spacing rhythm for every page.
+   #root keeps these above the per-page stylesheets. */
+#root h1 {
+  font-size: clamp(2rem, 1.2rem + 2.4vw, 3.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+#root h2:not(.cctv-h2):not(.ev-h2) {
+  font-size: clamp(1.6rem, 1.1rem + 1.5vw, 2.25rem);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+#root .cctv-h2, #root .ev-h2 { font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2rem); line-height: 1.25; }
+#root p { line-height: 1.65; text-wrap: pretty; }
+#root :is([class*="hero"]) p { max-width: 62ch; }
+#root :is(.faq-hero, .text-center) p { margin-inline: auto; }
+
+/* Same breathing room at the top of every hero */
+#root :is(.about-hero, .cctv-hero, .faq-hero, .it-hero, .ev-charging__hero, .ev-cert-hero) {
+  padding-block: clamp(32px, 4vw, 60px);
+}
+
+/* Home */
+#root .ev-hero { padding-top: clamp(28px, 4vw, 56px); }
+#root .ev-hero__grid { align-items: center; gap: clamp(28px, 4vw, 56px); }
+#root .ev-hero .ev-kicker:empty { display: none; }
+#root .ev-hero h1 { margin: 0 0 18px; max-width: 16ch; }
+#root .ev-hero__visual { min-height: 440px; }
+#root :is(.ev-services, .ev-process) { padding-block: clamp(48px, 5vw, 72px); }
+#root .ev-section-head { margin-bottom: 32px; }
+
+@media (min-width: 992px) {
+  #root .ev-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+/* Form pages: keep the card clear of the header */
+#root .contact-us-page { padding-block: 32px; }

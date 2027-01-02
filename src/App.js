@@ -6,6 +6,8 @@ import Loader from "./components/Loader/Loader";
 import CookieConsent from "./components/Consent/CookieConsent";
 import { loadSeasonalEffects, cleanupSeasonalEffects } from "./pages/Pricing Layout/seasonalEffects";
 
+import "./layout.css";
+
 const App = () => {
 
   useEffect(() => {
