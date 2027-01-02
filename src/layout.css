@@ -36,3 +36,23 @@
 
 /* Form pages: keep the card clear of the header */
 #root .contact-us-page { padding-block: 32px; }
+
+/* Service heroes: one shared look */
+#root .cctv-hero { background: linear-gradient(180deg, #eef8f1, #fff); }
+#root .cctv-hero .cctv-grid { align-items: center; column-gap: clamp(24px, 4vw, 56px); }
+#root .cctv-hero img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 18px 40px rgba(8, 40, 61, 0.14); }
+
+/* Page sections: less empty space, consistent headings */
+#root .cctv-section:not(.cctv-hero) { padding-block: clamp(36px, 4vw, 60px); }
+#root .cctv-h2, #root .ev-h2 { margin-bottom: 20px; color: #08283d; }
+#root .section--dark :is(.cctv-h2, .ev-h2, h2) { color: #fff; }
+
+/* Buttons: same shape everywhere, visible keyboard focus */
+#root :is(button, a[class*="btn"]) { border-radius: 10px; }
+#root :is(.slick-dots button, .header button) { border-radius: revert-layer; }
+#root :is(a, button, [role="button"]):focus-visible { outline: 3px solid #22c55e; outline-offset: 2px; }
+
+/* Cookie banner: compact, and out of the way */
+#root .cookie-consent { right: auto; max-width: min(380px, calc(100% - 24px)); padding: 12px; }
+#root .cookie-consent p { font-size: 13px; line-height: 1.45; margin-bottom: 8px; }
+#root .cookie-consent button { min-height: 44px; }

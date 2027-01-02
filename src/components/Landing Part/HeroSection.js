@@ -284,35 +284,6 @@ const HeroSection = () => {
 
   return (
     <main className="ev-home">
-      <section className="ev-advertising" aria-label="Eco Voltex announcements">
-        <Slider className="ev-advertising__slider" {...adSliderSettings}>
-          {advertisingSlides.map((slide) => (
-            <article
-              className={`ev-advertising__slide ev-advertising__slide--${slide.id}`}
-              key={slide.id}
-            >
-              <div className="ev-shell ev-advertising__inner">
-                <div className="ev-advertising__copy">
-                  <span className="ev-advertising__eyebrow">
-                    <Zap size={14} aria-hidden="true" />
-                    {slide.eyebrow}
-                  </span>
-                  <h2>{slide.title}</h2>
-                  <p>{slide.text}</p>
-                </div>
-                <button
-                  className="ev-advertising__button"
-                  onClick={() => goTo(slide.path)}
-                >
-                  {slide.action}
-                  <ArrowUpRight size={17} aria-hidden="true" />
-                </button>
-              </div>
-            </article>
-          ))}
-        </Slider>
-      </section>
-
       <section className="ev-hero" aria-labelledby="ev-hero-title">
         <div className="ev-hero__shade" />
         <div className="ev-shell ev-hero__grid">
@@ -394,6 +365,35 @@ const HeroSection = () => {
             </div>
           </motion.div>
         </div>
+      </section>
+
+      <section className="ev-advertising" aria-label="Eco Voltex announcements">
+        <Slider className="ev-advertising__slider" {...adSliderSettings}>
+          {advertisingSlides.map((slide) => (
+            <article
+              className={`ev-advertising__slide ev-advertising__slide--${slide.id}`}
+              key={slide.id}
+            >
+              <div className="ev-shell ev-advertising__inner">
+                <div className="ev-advertising__copy">
+                  <span className="ev-advertising__eyebrow">
+                    <Zap size={14} aria-hidden="true" />
+                    {slide.eyebrow}
+                  </span>
+                  <h2>{slide.title}</h2>
+                  <p>{slide.text}</p>
+                </div>
+                <button
+                  className="ev-advertising__button"
+                  onClick={() => goTo(slide.path)}
+                >
+                  {slide.action}
+                  <ArrowUpRight size={17} aria-hidden="true" />
+                </button>
+              </div>
+            </article>
+          ))}
+        </Slider>
       </section>
 
       <section className="ev-services" aria-labelledby="ev-services-title">
